@@ -8864,8 +8864,8 @@ data;codigo;descricao;categoria;valor_reais
 2026-12-01;1721500101000000;"Cota-parte do ICMS - Próprio";"Transferências";332942,05
 2026-12-01;1721520101000000;"Cota-Parte do IPI - Municípios - Principal - PRÓPRIO";"Transferências";3744,37
 2026-12-01;1751500100000000;"Transferências de recursos do fundo de manutenção e desenvolvimento da educação básica e de valorização dos profissionais da educação - FUNDEB - Principal";"Transferências";523930,38
-2026-12-02;1112500101000000;"IPTU - Principal - Próprio";"IPTU";236,43
-2026-12-02;1112500201000000;"IPTU - Multas e Juros - Próprio";"IPTU";19,46
+2026-12-02;1112500101000000;"IPTU - Principal - Próprio";"IPTU";393,48
+2026-12-02;1112500201000000;"IPTU - Multas e Juros - Próprio";"IPTU";32,33
 2026-12-02;1112500301000000;"IPTU - Dívida Ativa - Próprio";"IPTU";1816,46
 2026-12-02;1112500401000000;"IPTU - Multas e Juros Dívida Ativa - Próprio";"IPTU";402,74
 2026-12-02;1112530101000000;"ITBI - Próprio";"ITBI";16763,16
@@ -8882,14 +8882,14 @@ data;codigo;descricao;categoria;valor_reais
 2026-12-02;1121010305000000;"Taxa de Vistoria e Fiscalização - Dívida Ativa";"Taxas";447,53
 2026-12-02;1121010405000000;"Taxa de Vistoria e Fiscalização - Multas e Juros Dívida Ativa";"Taxas";257,19
 2026-12-02;1122010102000000;"Taxa de Expediente - Principal";"Taxas";584,13
-2026-12-02;1122010103000000;"Taxa de Incêndio - Principal";"Taxas";57,19
-2026-12-02;1122010203000000;"Taxa de Incêndio - Multas e Juros";"Taxas";4,93
+2026-12-02;1122010103000000;"Taxa de Incêndio - Principal";"Taxas";99,33
+2026-12-02;1122010203000000;"Taxa de Incêndio - Multas e Juros";"Taxas";8,55
 2026-12-02;1122010302000000;"Taxa de Expediente - Dívida Ativa";"Taxas";4,31
 2026-12-02;1122010303000000;"Taxa de Incêndio - Dívida Ativa";"Taxas";290,98
 2026-12-02;1122010402000000;"Taxa de Expediente - Multas e Juros Dívida Ativa";"Taxas";5,02
 2026-12-02;1122010403000000;"Taxa de Incêndio - Multas e Juros Dívida Ativa";"Taxas";211,46
-2026-12-02;1122530100000000;"Taxa pela prestação de serviços de limpeza pública e manejo de resíduos sólidos. - Principal";"Taxas";248,32
-2026-12-02;1122530200000000;"Taxa pela prestação de serviços de limpeza pública e manejo de resíduos sólidos. - Multas e Juros de Mora";"Taxas";20,74
+2026-12-02;1122530100000000;"Taxa pela prestação de serviços de limpeza pública e manejo de resíduos sólidos. - Principal";"Taxas";428,92
+2026-12-02;1122530200000000;"Taxa pela prestação de serviços de limpeza pública e manejo de resíduos sólidos. - Multas e Juros de Mora";"Taxas";35,59
 2026-12-02;1122530300000000;"Taxa pela prestação de serviços de limpeza pública e manejo de resíduos sólidos. - Dívida Ativa";"Taxas";690,25
 2026-12-02;1122530400000000;"Taxa pela prestação de serviços de limpeza pública e manejo de resíduos sólidos. - Multas e Juros de Mora da Dívida Ativa";"Taxas";229,43
 2026-12-02;1411010100000000;"Receita agropecuária - Principal";"Outras receitas";343,14
@@ -8901,4 +8901,67 @@ data;codigo;descricao;categoria;valor_reais
 2026-12-02;1721510101000000;"Cota-Parte do IPVA - Principal - PRÓPRIO";"Transferências";5994,58
 2026-12-02;1724510101000000;"Transferências de convênios para o transporte escolar - Principal";"Transferências";137524,30
 2026-12-02;1922990199990000;"Outras Restituições";"Outras receitas";5724,88
-2026-12-03;1411010100000000;"Receita agropecuária - Principal";"Outras receitas";228,76
+2026-12-03;1112500101000000;"IPTU - Principal - Próprio";"IPTU";572,22
+2026-12-03;1112500201000000;"IPTU - Multas e Juros - Próprio";"IPTU";46,35
+2026-12-03;1112500301000000;"IPTU - Dívida Ativa - Próprio";"IPTU";888,55
+2026-12-03;1112500401000000;"IPTU - Multas e Juros Dívida Ativa - Próprio";"IPTU";320,22
+2026-12-03;1112530101000000;"ITBI - Próprio";"ITBI";14840,90
+2026-12-03;1113034101010000;"IRRF - Outros Rendimentos - PRÓPRIO";"IRRF";23145,12
+2026-12-03;1114511101000000;"ISS - Próprio";"ISS";33228,49
+2026-12-03;1114511201000000;"ISS - Multas e Juros - Próprio";"ISS";894,28
+2026-12-03;1114511301000000;"ISS - Dívida Ativa - Próprio";"ISS";164,19
+2026-12-03;1114511401000000;"ISS - Multas e Juros Dívida Ativa - Próprio";"ISS";134,14
+2026-12-03;1121010106000000;"Taxa de Controle e Fiscal. Ambiental - Principal";"Taxas";604,23
+2026-12-03;1121010107000000;"Taxa de Vistoria e Inspeção Sanitária";"Taxas";361,20
+2026-12-03;1121010305000000;"Taxa de Vistoria e Fiscalização - Dívida Ativa";"Taxas";341,77
+2026-12-03;1121010405000000;"Taxa de Vistoria e Fiscalização - Multas e Juros Dívida Ativa";"Taxas";262,22
+2026-12-03;1122010102000000;"Taxa de Expediente - Principal";"Taxas";361,20
+2026-12-03;1122010103000000;"Taxa de Incêndio - Principal";"Taxas";94,81
+2026-12-03;1122010202000000;"Taxa de Expediente - Multas e Juros";"Taxas";2,26
+2026-12-03;1122010203000000;"Taxa de Incêndio - Multas e Juros";"Taxas";8,07
+2026-12-03;1122010303000000;"Taxa de Incêndio - Dívida Ativa";"Taxas";172,98
+2026-12-03;1122010403000000;"Taxa de Incêndio - Multas e Juros Dívida Ativa";"Taxas";107,76
+2026-12-03;1122530100000000;"Taxa pela prestação de serviços de limpeza pública e manejo de resíduos sólidos. - Principal";"Taxas";519,22
+2026-12-03;1122530200000000;"Taxa pela prestação de serviços de limpeza pública e manejo de resíduos sólidos. - Multas e Juros de Mora";"Taxas";42,23
+2026-12-03;1122530300000000;"Taxa pela prestação de serviços de limpeza pública e manejo de resíduos sólidos. - Dívida Ativa";"Taxas";391,28
+2026-12-03;1122530400000000;"Taxa pela prestação de serviços de limpeza pública e manejo de resíduos sólidos. - Multas e Juros de Mora da Dívida Ativa";"Taxas";140,73
+2026-12-03;1411010100000000;"Receita agropecuária - Principal";"Outras receitas";1429,75
+2026-12-03;1411010200000000;"Receita agropecuária - Multas e Juros de Mora";"Outras receitas";3,42
+2026-12-03;1411010300000000;"Receita agropecuária - Dívida Ativa";"Outras receitas";13,54
+2026-12-03;1411010400000000;"Receita agropecuária - Multas e Juros de Mora da Dívida Ativa";"Outras receitas";3,17
+2026-12-03;1611010301000000;"Serviços Agropecuários - Divida Ativa";"Outras receitas";353,85
+2026-12-03;1611010401000000;"Serviços Agropecuários - Divida Ativa - Multas e Juros";"Outras receitas";129,06
+2026-12-04;1112500101000000;"IPTU - Principal - Próprio";"IPTU";372,76
+2026-12-04;1112500201000000;"IPTU - Multas e Juros - Próprio";"IPTU";31,40
+2026-12-04;1112500301000000;"IPTU - Dívida Ativa - Próprio";"IPTU";761,26
+2026-12-04;1112500401000000;"IPTU - Multas e Juros Dívida Ativa - Próprio";"IPTU";220,41
+2026-12-04;1112530101000000;"ITBI - Próprio";"ITBI";4045,85
+2026-12-04;1113034101010000;"IRRF - Outros Rendimentos - PRÓPRIO";"IRRF";132,23
+2026-12-04;1114511101000000;"ISS - Próprio";"ISS";550,79
+2026-12-04;1114511301000000;"ISS - Dívida Ativa - Próprio";"ISS";1181,88
+2026-12-04;1114511401000000;"ISS - Multas e Juros Dívida Ativa - Próprio";"ISS";372,65
+2026-12-04;1121010101000000;"Taxa de Licença Func.Est.Com.,Ind e Serviços - Principal";"Taxas";662,20
+2026-12-04;1121010102000000;"Taxa de Licença para Execução de Obras - Principal";"Taxas";121,75
+2026-12-04;1121010104000000;"Taxa de Vistoria Sanitária de Obras - Principal";"Taxas";147,80
+2026-12-04;1121010302000000;"Taxa de Licença para Execução de Obras - Divida Ativa";"Taxas";56,75
+2026-12-04;1121010305000000;"Taxa de Vistoria e Fiscalização - Dívida Ativa";"Taxas";257,04
+2026-12-04;1121010307000000;"Taxa de Vistoria e Inspeção Sanitária - Dívida Ativa";"Taxas";50,32
+2026-12-04;1121010402000000;"Taxa de Licença para Execução de Obras - Multas e Juros Divida Ativa";"Taxas";96,08
+2026-12-04;1121010405000000;"Taxa de Vistoria e Fiscalização - Multas e Juros Dívida Ativa";"Taxas";109,39
+2026-12-04;1121010407000000;"Taxa de Vistoria e Inspeção Sanitária - Dívida Ativa - Multas e Juros";"Taxas";44,53
+2026-12-04;1122010102000000;"Taxa de Expediente - Principal";"Taxas";90,30
+2026-12-04;1122010103000000;"Taxa de Incêndio - Principal";"Taxas";52,67
+2026-12-04;1122010203000000;"Taxa de Incêndio - Multas e Juros";"Taxas";4,70
+2026-12-04;1122010302000000;"Taxa de Expediente - Dívida Ativa";"Taxas";0,96
+2026-12-04;1122010303000000;"Taxa de Incêndio - Dívida Ativa";"Taxas";129,16
+2026-12-04;1122010402000000;"Taxa de Expediente - Multas e Juros Dívida Ativa";"Taxas";0,24
+2026-12-04;1122010403000000;"Taxa de Incêndio - Multas e Juros Dívida Ativa";"Taxas";106,16
+2026-12-04;1122530100000000;"Taxa pela prestação de serviços de limpeza pública e manejo de resíduos sólidos. - Principal";"Taxas";428,92
+2026-12-04;1122530200000000;"Taxa pela prestação de serviços de limpeza pública e manejo de resíduos sólidos. - Multas e Juros de Mora";"Taxas";36,16
+2026-12-04;1122530300000000;"Taxa pela prestação de serviços de limpeza pública e manejo de resíduos sólidos. - Dívida Ativa";"Taxas";368,33
+2026-12-04;1122530400000000;"Taxa pela prestação de serviços de limpeza pública e manejo de resíduos sólidos. - Multas e Juros de Mora da Dívida Ativa";"Taxas";93,19
+2026-12-04;1411010100000000;"Receita agropecuária - Principal";"Outras receitas";571,90
+2026-12-04;1411010200000000;"Receita agropecuária - Multas e Juros de Mora";"Outras receitas";41,18
+2026-12-04;1911010300000000;"Multas previstas em legislação específica - Dívida Ativa";"Outras receitas";46,29
+2026-12-04;1911010400000000;"Multas previstas em legislação específica - Multas e Juros de Mora da Dívida Ativa";"Outras receitas";12,29
+2026-12-04;2419510113000000;"Emenda Parlamentar nº 202640330003 - Lucas Redecker";"Transferências";497500,00
