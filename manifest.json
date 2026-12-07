@@ -1,11 +1,11 @@
 {
-  "coletado_em": "2026-12-06T14:52:23-03:00",
+  "coletado_em": "2026-12-07T19:51:25-03:00",
   "fonte": {
     "portal": "https://transparencia.abase.com.br/home/apvqyIT7vjY=",
     "api": "https://apitransparencia.abase.com.br/",
     "entidade": 0
   },
-  "ultimo_lancamento": "2026-12-04",
+  "ultimo_lancamento": "2026-12-07",
   "anos": [
     2025,
     2026
@@ -130,8 +130,8 @@
         "ok": true
       },
       "12": {
-        "soma": 164527846,
-        "totalizador": 164527846,
+        "soma": 173967095,
+        "totalizador": 173967095,
         "ok": true
       }
     }
@@ -140,12 +140,12 @@
     "receitas/2025.json": "sha256:9dd4eb9fcf2f6e36f4fc64641e3b4e0132e226a0bc785f83ac73a0de4df956b9",
     "receitas/2025.csv": "sha256:3659c1785195eaddbdfe3948c682fa916d42e0178073b019b38912cc77ffd79d",
     "totais/2025.json": "sha256:084d2af37c2f062bbf5d99053894b29c056e3ba26f2f695bef370c49fdeec98b",
-    "receitas/2026.json": "sha256:968fe167683d537c337e133d4d33c0b74505f11ec9fef451b42c96f30f5947cb",
-    "receitas/2026.csv": "sha256:b4fba151cd400afcc04ecb7648b95903c3b1faf34b92315b7b1930a0f97e9291",
-    "totais/2026.json": "sha256:4f3633a71a8ad92f68553c71a8c3f05f82d54a0a509674dbc027ab1b97d3821b",
+    "receitas/2026.json": "sha256:13055c307e1adae9e5813ec4892b7c851479608f9a5e8d5869757add69372d11",
+    "receitas/2026.csv": "sha256:09cf992277ca496d1c40dbd73f659c8f5a2c17693743995842e9b36e39f20c71",
+    "totais/2026.json": "sha256:a28b3abc7c8c2657875bdde1d9a9cab8e5169931d99f7362191c086c7dddfd36",
     "codigos.json": "sha256:fc50fe8fc4c9b61177b2a392b351eff9385b45d1d24ebbf3abf76ffce0d5b08d",
     "populacao.json": "sha256:53ef5d5b7e24fbf228a861462f830b75f820a11a989cac4a858aef28a16bdd92",
-    "historico-alteracoes.json": "sha256:ee4e0476649df47186b5a8d5367cf28a58b1fb88d05d7dc767bce4829a28371c",
-    "site.json": "sha256:4840abb273bb464d3cd62ba0a6a746cae80bfe725968fa33e6c0bae4f9581e3e"
+    "historico-alteracoes.json": "sha256:a7b34b6b4ffbcf38bb9d19d53cbc040f1c048b3678ba42c96e4cd43814d33732",
+    "site.json": "sha256:48a38b58e9278405758c00908192c3566e6de18b0615c1f52afc0d91d52e478a"
   }
 }
