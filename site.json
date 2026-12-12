@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "coletado_em": "2026-12-10T23:37:03-03:00",
-  "ultimo_lancamento": "2026-12-10",
+  "coletado_em": "2026-12-11T23:28:07-03:00",
+  "ultimo_lancamento": "2026-12-11",
   "fonte": {
     "portal": "https://transparencia.abase.com.br/home/apvqyIT7vjY=",
     "portalReceitas": "https://transparencia.abase.com.br/receitas/apvqyIT7vjY=",
@@ -3456,6 +3456,126 @@
       "codigo": "1713505102000000",
       "antes": 0,
       "depois": 8430348
+    },
+    {
+      "detectado_em": "2026-12-11",
+      "ano": 2026,
+      "mes": 12,
+      "codigo": "1112500301000000",
+      "antes": 1480582,
+      "depois": 1523556
+    },
+    {
+      "detectado_em": "2026-12-11",
+      "ano": 2026,
+      "mes": 12,
+      "codigo": "1112500401000000",
+      "antes": 293153,
+      "depois": 303765
+    },
+    {
+      "detectado_em": "2026-12-11",
+      "ano": 2026,
+      "mes": 12,
+      "codigo": "1112530101000000",
+      "antes": 4113116,
+      "depois": 4223116
+    },
+    {
+      "detectado_em": "2026-12-11",
+      "ano": 2026,
+      "mes": 12,
+      "codigo": "1114511101000000",
+      "antes": 8118374,
+      "depois": 8227949
+    },
+    {
+      "detectado_em": "2026-12-11",
+      "ano": 2026,
+      "mes": 12,
+      "codigo": "1114511201000000",
+      "antes": 279569,
+      "depois": 283801
+    },
+    {
+      "detectado_em": "2026-12-11",
+      "ano": 2026,
+      "mes": 12,
+      "codigo": "1114511301000000",
+      "antes": 501388,
+      "depois": 522160
+    },
+    {
+      "detectado_em": "2026-12-11",
+      "ano": 2026,
+      "mes": 12,
+      "codigo": "1114511401000000",
+      "antes": 148657,
+      "depois": 156233
+    },
+    {
+      "detectado_em": "2026-12-11",
+      "ano": 2026,
+      "mes": 12,
+      "codigo": "1121010102000000",
+      "antes": 109722,
+      "depois": 122051
+    },
+    {
+      "detectado_em": "2026-12-11",
+      "ano": 2026,
+      "mes": 12,
+      "codigo": "1121010305000000",
+      "antes": 168226,
+      "depois": 170534
+    },
+    {
+      "detectado_em": "2026-12-11",
+      "ano": 2026,
+      "mes": 12,
+      "codigo": "1121010405000000",
+      "antes": 115874,
+      "depois": 116729
+    },
+    {
+      "detectado_em": "2026-12-11",
+      "ano": 2026,
+      "mes": 12,
+      "codigo": "1122010102000000",
+      "antes": 329826,
+      "depois": 352702
+    },
+    {
+      "detectado_em": "2026-12-11",
+      "ano": 2026,
+      "mes": 12,
+      "codigo": "1122010303000000",
+      "antes": 320930,
+      "depois": 326807
+    },
+    {
+      "detectado_em": "2026-12-11",
+      "ano": 2026,
+      "mes": 12,
+      "codigo": "1122010403000000",
+      "antes": 238542,
+      "depois": 243950
+    },
+    {
+      "detectado_em": "2026-12-11",
+      "ano": 2026,
+      "mes": 12,
+      "codigo": "1122530300000000",
+      "antes": 659619,
+      "depois": 670726
+    },
+    {
+      "detectado_em": "2026-12-11",
+      "ano": 2026,
+      "mes": 12,
+      "codigo": "1122530400000000",
+      "antes": 122585,
+      "depois": 125512
     }
   ],
   "anos": {
@@ -5366,11 +5486,11 @@
     },
     "2026": {
       "ano": 2026,
-      "ate": "2026-12-10",
+      "ate": "2026-12-11",
       "mes_parcial": 12,
-      "arrecadado": 13179439432,
+      "arrecadado": 13225212541,
       "orcado": 14264000000,
-      "percentual": 92.4,
+      "percentual": 92.72,
       "por_mes": [
         1033599526,
         909962775,
@@ -5383,7 +5503,7 @@
         1062804445,
         997446127,
         1742699339,
-        606460935
+        652234044
       ],
       "municipal_por_mes": [
         80118998,
@@ -5397,16 +5517,16 @@
         146276359,
         145444513,
         106740502,
-        35055376
+        69643976
       ],
       "grupos": {
-        "municipal": 1651098673,
-        "fora": 11217271330,
-        "outras": 311069429
+        "municipal": 1685687273,
+        "fora": 11228303170,
+        "outras": 311222098
       },
       "categorias": {
         "iss": {
-          "total": 501545805,
+          "total": 503217245,
           "por_mes": [
             32717880,
             22805378,
@@ -5419,28 +5539,28 @@
             63482240,
             75394293,
             47596933,
-            9047988
+            10719428
           ],
           "codigos": [
             {
               "c": "1114511101000000",
               "d": "ISS - Próprio",
-              "v": 485211922
+              "v": 486798047
             },
             {
               "c": "1114511301000000",
               "d": "ISS - Dívida Ativa - Próprio",
-              "v": 9389843
+              "v": 9448134
             },
             {
               "c": "1114511201000000",
               "d": "ISS - Multas e Juros - Próprio",
-              "v": 5496872
+              "v": 5506804
             },
             {
               "c": "1114511401000000",
               "d": "ISS - Multas e Juros Dívida Ativa - Próprio",
-              "v": 1447168
+              "v": 1464260
             },
             {
               "c": "1114511102000000",
@@ -5485,7 +5605,7 @@
           ]
         },
         "iptu": {
-          "total": 359298968,
+          "total": 372153052,
           "por_mes": [
             10710774,
             11988561,
@@ -5498,28 +5618,28 @@
             17186463,
             7722631,
             5465064,
-            2214359
+            15068443
           ],
           "codigos": [
             {
               "c": "1112500101000000",
               "d": "IPTU - Principal - Próprio",
-              "v": 271686173
+              "v": 274462357
             },
             {
               "c": "1112500301000000",
               "d": "IPTU - Dívida Ativa - Próprio",
-              "v": 75857651
+              "v": 84184181
             },
             {
               "c": "1112500401000000",
               "d": "IPTU - Multas e Juros Dívida Ativa - Próprio",
-              "v": 10569473
+              "v": 12081743
             },
             {
               "c": "1112500201000000",
               "d": "IPTU - Multas e Juros - Próprio",
-              "v": 1185671
+              "v": 1424771
             },
             {
               "c": "1112500102000000",
@@ -5564,7 +5684,7 @@
           ]
         },
         "itbi": {
-          "total": 84743038,
+          "total": 84901391,
           "por_mes": [
             4785787,
             5111500,
@@ -5577,13 +5697,13 @@
             7739803,
             9820302,
             4102515,
-            4113116
+            4271469
           ],
           "codigos": [
             {
               "c": "1112530101000000",
               "d": "ITBI - Próprio",
-              "v": 84146778
+              "v": 84305131
             },
             {
               "c": "1112530301000000",
@@ -5623,7 +5743,7 @@
           ]
         },
         "irrf": {
-          "total": 263273759,
+          "total": 282848111,
           "por_mes": [
             10812265,
             18943659,
@@ -5636,18 +5756,18 @@
             33954258,
             24591003,
             25530707,
-            4136277
+            23710629
           ],
           "codigos": [
             {
               "c": "1113031101010000",
               "d": "IRRF - Trabalho - PRÓPRIO",
-              "v": 208451090
+              "v": 227968244
             },
             {
               "c": "1113034101010000",
               "d": "IRRF - Outros Rendimentos - PRÓPRIO",
-              "v": 47605617
+              "v": 47662815
             },
             {
               "c": "1113031102010000",
@@ -5682,7 +5802,7 @@
           ]
         },
         "taxas": {
-          "total": 285056487,
+          "total": 285386858,
           "por_mes": [
             8925388,
             18937850,
@@ -5695,18 +5815,18 @@
             11341565,
             11883653,
             9382412,
-            3406310
+            3736681
           ],
           "codigos": [
             {
               "c": "1122530100000000",
               "d": "Taxa pela prestação de serviços de limpeza pública e manejo de resíduos sólidos. - Principal",
-              "v": 99134379
+              "v": 99197589
             },
             {
               "c": "1122010103000000",
               "d": "Taxa de Incêndio - Principal",
-              "v": 39971099
+              "v": 39985848
             },
             {
               "c": "1121010107000000",
@@ -5716,12 +5836,12 @@
             {
               "c": "1122530300000000",
               "d": "Taxa pela prestação de serviços de limpeza pública e manejo de resíduos sólidos. - Dívida Ativa",
-              "v": 22780346
+              "v": 22864596
             },
             {
               "c": "1122010102000000",
               "d": "Taxa de Expediente - Principal",
-              "v": 20658596
+              "v": 20708562
             },
             {
               "c": "1121010105000000",
@@ -5731,12 +5851,12 @@
             {
               "c": "1121010102000000",
               "d": "Taxa de Licença para Execução de Obras - Principal",
-              "v": 14519672
+              "v": 14538021
             },
             {
               "c": "1122010303000000",
               "d": "Taxa de Incêndio - Dívida Ativa",
-              "v": 10945676
+              "v": 10979150
             },
             {
               "c": "1121010106000000",
@@ -5746,17 +5866,17 @@
             {
               "c": "1122010403000000",
               "d": "Taxa de Incêndio - Multas e Juros Dívida Ativa",
-              "v": 5281670
+              "v": 5306121
             },
             {
               "c": "1121010305000000",
               "d": "Taxa de Vistoria e Fiscalização - Dívida Ativa",
-              "v": 4488766
+              "v": 4496869
             },
             {
               "c": "1122530400000000",
               "d": "Taxa pela prestação de serviços de limpeza pública e manejo de resíduos sólidos. - Multas e Juros de Mora da Dívida Ativa",
-              "v": 3453514
+              "v": 3467946
             },
             {
               "c": "1121010101000000",
@@ -5766,12 +5886,12 @@
             {
               "c": "1121010104000000",
               "d": "Taxa de Vistoria Sanitária de Obras - Principal",
-              "v": 2184903
+              "v": 2192635
             },
             {
               "c": "1121010405000000",
               "d": "Taxa de Vistoria e Fiscalização - Multas e Juros Dívida Ativa",
-              "v": 1403504
+              "v": 1405415
             },
             {
               "c": "1121010307000000",
@@ -5781,7 +5901,7 @@
             {
               "c": "1122010302000000",
               "d": "Taxa de Expediente - Dívida Ativa",
-              "v": 600895
+              "v": 603905
             },
             {
               "c": "1121010302000000",
@@ -5791,12 +5911,12 @@
             {
               "c": "1121010306000000",
               "d": "Taxa de Controle e Fiscal. Ambiental - Dívida Ativa",
-              "v": 565076
+              "v": 565123
             },
             {
               "c": "1122530200000000",
               "d": "Taxa pela prestação de serviços de limpeza pública e manejo de resíduos sólidos. - Multas e Juros de Mora",
-              "v": 332920
+              "v": 337945
             },
             {
               "c": "1121010301000000",
@@ -5811,7 +5931,7 @@
             {
               "c": "1122010402000000",
               "d": "Taxa de Expediente - Multas e Juros Dívida Ativa",
-              "v": 195231
+              "v": 195623
             },
             {
               "c": "1121010402000000",
@@ -5831,12 +5951,12 @@
             {
               "c": "1122010203000000",
               "d": "Taxa de Incêndio - Multas e Juros",
-              "v": 147942
+              "v": 149195
             },
             {
               "c": "1121010406000000",
               "d": "Taxa de Controle e Fiscal. Ambiental - Multas e Juros Dívida Ativa",
-              "v": 75439
+              "v": 75456
             },
             {
               "c": "1121010207000000",
@@ -5969,7 +6089,7 @@
           ]
         },
         "transferencias": {
-          "total": 11217271330,
+          "total": 11228303170,
           "por_mes": [
             946527487,
             764188815,
@@ -5982,7 +6102,7 @@
             913045878,
             815316801,
             1622090193,
-            571044843
+            582076683
           ],
           "codigos": [
             {
@@ -6061,6 +6181,11 @@
               "v": 58139058
             },
             {
+              "c": "1723500101000000",
+              "d": "PIAPS - Sociodemográfico",
+              "v": 51715346
+            },
+            {
               "c": "1713502101000000",
               "d": "Teto Financeiro",
               "v": 51389781
@@ -6069,11 +6194,6 @@
               "c": "2419510113000000",
               "d": "Emenda Parlamentar nº 202640330003 - Lucas Redecker",
               "v": 49750000
-            },
-            {
-              "c": "1723500101000000",
-              "d": "PIAPS - Sociodemográfico",
-              "v": 47051690
             },
             {
               "c": "2419510112000000",
@@ -6108,7 +6228,7 @@
             {
               "c": "1723500104000000",
               "d": "PIAPS - (ESF, EAP, ESB)",
-              "v": 27729000
+              "v": 30589000
             },
             {
               "c": "1729990102000000",
@@ -6171,14 +6291,14 @@
               "v": 15000000
             },
             {
+              "c": "1723500106000000",
+              "d": "Saúde Mental - Port. 307/2007",
+              "v": 14400000
+            },
+            {
               "c": "1721520101000000",
               "d": "Cota-Parte do IPI - Municípios - Principal - PRÓPRIO",
               "v": 14159266
-            },
-            {
-              "c": "1723500106000000",
-              "d": "Saúde Mental - Port. 307/2007",
-              "v": 13200000
             },
             {
               "c": "2422990105000000",
@@ -6241,9 +6361,19 @@
               "v": 9705180
             },
             {
+              "c": "1723500108000000",
+              "d": "Programa Transporte Eletivo - Port. SES 976/25",
+              "v": 9612680
+            },
+            {
               "c": "1719580100000000",
               "d": "Transferência obrigatória decorrente da lei complementar nº 176/2020 - Principal",
               "v": 9594748
+            },
+            {
+              "c": "1724990103000000",
+              "d": "Programa de atendimento à criança - Principal",
+              "v": 9375600
             },
             {
               "c": "1724990199050000",
@@ -6251,14 +6381,9 @@
               "v": 8950000
             },
             {
-              "c": "1723500108000000",
-              "d": "Programa Transporte Eletivo - Port. SES 976/25",
-              "v": 8738800
-            },
-            {
-              "c": "1724990103000000",
-              "d": "Programa de atendimento à criança - Principal",
-              "v": 8626800
+              "c": "1723500103000000",
+              "d": "Farmácia Básica",
+              "v": 6426048
             },
             {
               "c": "1716500109000000",
@@ -6269,11 +6394,6 @@
               "c": "1712510100000000",
               "d": "Cota-parte da compensação financeira pela exploração de recursos minerais - cfem - Principal",
               "v": 6254825
-            },
-            {
-              "c": "1723500103000000",
-              "d": "Farmácia Básica",
-              "v": 5890544
             },
             {
               "c": "1716500104000000",
@@ -6343,7 +6463,7 @@
             {
               "c": "1723500102000000",
               "d": "Oficina Terapêutica - Saúde Mental",
-              "v": 1650000
+              "v": 1800000
             },
             {
               "c": "1723500109000000",
@@ -6428,7 +6548,7 @@
           ]
         },
         "outras": {
-          "total": 311069429,
+          "total": 311222098,
           "por_mes": [
             6953041,
             55057952,
@@ -6441,7 +6561,7 @@
             3482208,
             36684813,
             13868644,
-            360716
+            513385
           ],
           "codigos": [
             {
@@ -6477,7 +6597,7 @@
             {
               "c": "1411010100000000",
               "d": "Receita agropecuária - Principal",
-              "v": 13486168
+              "v": 13634862
             },
             {
               "c": "1321011104540000",
@@ -6950,14 +7070,14 @@
               "v": 148271
             },
             {
+              "c": "1411010200000000",
+              "d": "Receita agropecuária - Multas e Juros de Mora",
+              "v": 147455
+            },
+            {
               "c": "1321011102070000",
               "d": "Rendimentos - Atenção Primária Estado",
               "v": 146787
-            },
-            {
-              "c": "1411010200000000",
-              "d": "Receita agropecuária - Multas e Juros de Mora",
-              "v": 143480
             },
             {
               "c": "1321011104500000",
@@ -7213,23 +7333,23 @@
         }
       },
       "anterior": {
-        "ate": "2025-12-10",
-        "arrecadado": 12421575829,
+        "ate": "2025-12-11",
+        "arrecadado": 12424920431,
         "grupos": {
-          "municipal": 1861641963,
+          "municipal": 1864903335,
           "fora": 10104743266,
-          "outras": 455190600
+          "outras": 455273830
         },
         "categorias": {
-          "iss": 730380201,
-          "iptu": 332642893,
-          "itbi": 96722859,
-          "irrf": 312688075,
-          "taxas": 252603338,
+          "iss": 731938319,
+          "iptu": 333074377,
+          "itbi": 97467857,
+          "irrf": 312767559,
+          "taxas": 253050626,
           "cosip": 132822057,
           "outros-municipais": 3782540,
           "transferencias": 10104743266,
-          "outras": 455190600
+          "outras": 455273830
         }
       }
     }
