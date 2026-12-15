@@ -1,11 +1,11 @@
 {
-  "coletado_em": "2026-12-13T21:53:39-03:00",
+  "coletado_em": "2026-12-15T16:17:44-03:00",
   "fonte": {
     "portal": "https://transparencia.abase.com.br/home/apvqyIT7vjY=",
     "api": "https://apitransparencia.abase.com.br/",
     "entidade": 0
   },
-  "ultimo_lancamento": "2026-12-11",
+  "ultimo_lancamento": "2026-12-15",
   "anos": [
     2025,
     2026
@@ -130,8 +130,8 @@
         "ok": true
       },
       "12": {
-        "soma": 652234044,
-        "totalizador": 652234044,
+        "soma": 792472041,
+        "totalizador": 792472041,
         "ok": true
       }
     }
@@ -140,12 +140,12 @@
     "receitas/2025.json": "sha256:9dd4eb9fcf2f6e36f4fc64641e3b4e0132e226a0bc785f83ac73a0de4df956b9",
     "receitas/2025.csv": "sha256:3659c1785195eaddbdfe3948c682fa916d42e0178073b019b38912cc77ffd79d",
     "totais/2025.json": "sha256:084d2af37c2f062bbf5d99053894b29c056e3ba26f2f695bef370c49fdeec98b",
-    "receitas/2026.json": "sha256:91c22613e17f4977f5fe2dc9ba62495b052e67ccb3aa872f20018569e342bf92",
-    "receitas/2026.csv": "sha256:b396abdd62a3e7bc7ceb7e389dfc2c329b954f1493965440add3dfb1b93695f8",
-    "totais/2026.json": "sha256:3af9acd2a7825ad8f9703377a8d8c64ad8d3980d5869596cacb5d8e7e7b7e1c4",
-    "codigos.json": "sha256:fc50fe8fc4c9b61177b2a392b351eff9385b45d1d24ebbf3abf76ffce0d5b08d",
+    "receitas/2026.json": "sha256:db980480064d29bce3d99875568b7108bed3619b4ba27d714b65b6f9ea3e4c3f",
+    "receitas/2026.csv": "sha256:a53f836c5ae769ce94147ff77a3eaddca9ab8aecb0113478ec4b8ce757665010",
+    "totais/2026.json": "sha256:c779a0d448038c6616be58977935e7166ca5a1f98969a17926f1c1b9f6e4de86",
+    "codigos.json": "sha256:7c941d60f323ba89fb8c1586a0168739b742195c38aa5259c0ce770587a924fc",
     "populacao.json": "sha256:53ef5d5b7e24fbf228a861462f830b75f820a11a989cac4a858aef28a16bdd92",
-    "historico-alteracoes.json": "sha256:23471ae1f2056c4026d9fe7a19dd99ea29a79818c1fc3804d6b23ade70387830",
-    "site.json": "sha256:86e2c5a967c20e199a0a4f0e96d4053fdb1cfb2c5db2f4fef162a4df50c86d25"
+    "historico-alteracoes.json": "sha256:c5b2492ea5a0ca23c4fecac79a1e289ea3bf5c3c55cbf19fa570ed8123bb5d97",
+    "site.json": "sha256:197b4029e2d0332f6fee0a3a822b602cec03ebb5ef9a03051ae3dde5e951d385"
   }
 }
