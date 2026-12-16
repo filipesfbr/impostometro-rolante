@@ -1,11 +1,11 @@
 {
-  "coletado_em": "2026-12-16T01:18:59-03:00",
+  "coletado_em": "2026-12-16T16:36:29-03:00",
   "fonte": {
     "portal": "https://transparencia.abase.com.br/home/apvqyIT7vjY=",
     "api": "https://apitransparencia.abase.com.br/",
     "entidade": 0
   },
-  "ultimo_lancamento": "2026-12-15",
+  "ultimo_lancamento": "2026-12-16",
   "anos": [
     2025,
     2026
@@ -130,22 +130,22 @@
         "ok": true
       },
       "12": {
-        "soma": 792472041,
-        "totalizador": 792472041,
+        "soma": 831048492,
+        "totalizador": 831048492,
         "ok": true
       }
     }
   },
   "arquivos": {
     "receitas/2025.json": "sha256:9dd4eb9fcf2f6e36f4fc64641e3b4e0132e226a0bc785f83ac73a0de4df956b9",
-    "receitas/2025.csv": "sha256:3659c1785195eaddbdfe3948c682fa916d42e0178073b019b38912cc77ffd79d",
+    "receitas/2025.csv": "sha256:3704afffd14ffe599228fcf33293cb743ca82b8775b47897e89f15180a8aeaf7",
     "totais/2025.json": "sha256:084d2af37c2f062bbf5d99053894b29c056e3ba26f2f695bef370c49fdeec98b",
-    "receitas/2026.json": "sha256:db980480064d29bce3d99875568b7108bed3619b4ba27d714b65b6f9ea3e4c3f",
-    "receitas/2026.csv": "sha256:a53f836c5ae769ce94147ff77a3eaddca9ab8aecb0113478ec4b8ce757665010",
-    "totais/2026.json": "sha256:c779a0d448038c6616be58977935e7166ca5a1f98969a17926f1c1b9f6e4de86",
-    "codigos.json": "sha256:7c941d60f323ba89fb8c1586a0168739b742195c38aa5259c0ce770587a924fc",
+    "receitas/2026.json": "sha256:a7e7f65e8da526a7a60855866943b8bf8c63fd7bdadf396ee4f1f3efc288cc5a",
+    "receitas/2026.csv": "sha256:f62490f7ae1722434f9a5b2df1ba7c5a1c7a78632f561a0ea60289625a38352d",
+    "totais/2026.json": "sha256:36fb20d54ad1ba55a512e284ec13ffd0a66253f11fddc6b9bfbdb71b633d08d6",
+    "codigos.json": "sha256:59dd36f5a8049901e3e527cd93345457f47b742ada73536985bb3335a53cab62",
     "populacao.json": "sha256:53ef5d5b7e24fbf228a861462f830b75f820a11a989cac4a858aef28a16bdd92",
-    "historico-alteracoes.json": "sha256:c5b2492ea5a0ca23c4fecac79a1e289ea3bf5c3c55cbf19fa570ed8123bb5d97",
-    "site.json": "sha256:d1a11b0533d22c610444d79c8a736f06c49e29aaf11626e31724494611e9d6d6"
+    "historico-alteracoes.json": "sha256:cb9f61ab7f8671b4131fdc25766e146805b5a687bf274affb0100e197ef94680",
+    "site.json": "sha256:7b370d9078a7985984f4725d795f73b27eea5a7540ed13b92f6033d9319ad0e5"
   }
 }

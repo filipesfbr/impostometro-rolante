@@ -446,7 +446,7 @@ data;codigo;descricao;categoria;valor_reais
 2025-01-16;1723500102000000;"Oficina Terapêutica - Saúde Mental";"Transferências";1500,00
 2025-01-16;1723500103000000;"Farmácia Básica";"Transferências";4198,64
 2025-01-16;1723500104000000;"PIAPS - (ESF, EAP, ESB)";"Transferências";31289,16
-2025-01-16;1723500115000000;"Saúde Mental - Port.307/2007";"Transferências";12000,00
+2025-01-16;1723500115000000;"Programa Qualifica Vigilância RS";"Transferências";12000,00
 2025-01-16;1724990103010000;"Programa de atendimento à criança - PIM";"Transferências";8502,00
 2025-01-17;1112500301000000;"IPTU - Dívida Ativa - Próprio";"IPTU";539,54
 2025-01-17;1112500302000000;"IPTU - Dívida Ativa - MDE";"IPTU";224,96
@@ -1347,7 +1347,7 @@ data;codigo;descricao;categoria;valor_reais
 2025-02-17;1714500100000000;"Transferências do salário-educação - Principal";"Transferências";0,00
 2025-02-17;1723500102000000;"Oficina Terapêutica - Saúde Mental";"Transferências";32501,57
 2025-02-17;1723500104000000;"PIAPS - (ESF, EAP, ESB)";"Transferências";30532,20
-2025-02-17;1723500115000000;"Saúde Mental - Port.307/2007";"Transferências";12000,00
+2025-02-17;1723500115000000;"Programa Qualifica Vigilância RS";"Transferências";12000,00
 2025-02-18;1112500101000000;"IPTU - Principal - Próprio";"IPTU";2717,94
 2025-02-18;1112500102000000;"IPTU - Principal - MDE";"IPTU";1132,52
 2025-02-18;1112500103000000;"IPTU - Principal - ASPS";"IPTU";679,45
@@ -2399,7 +2399,7 @@ data;codigo;descricao;categoria;valor_reais
 2025-03-18;1723500102000000;"Oficina Terapêutica - Saúde Mental";"Transferências";1500,00
 2025-03-18;1723500103000000;"Farmácia Básica";"Transferências";5355,04
 2025-03-18;1723500104000000;"PIAPS - (ESF, EAP, ESB)";"Transferências";30532,20
-2025-03-18;1723500115000000;"Saúde Mental - Port.307/2007";"Transferências";12000,00
+2025-03-18;1723500115000000;"Programa Qualifica Vigilância RS";"Transferências";12000,00
 2025-03-18;1724990103010000;"Programa de atendimento à criança - PIM";"Transferências";9282,00
 2025-03-18;1751500100000000;"Transferências de recursos do fundo de manutenção e desenvolvimento da educação básica e de valorização dos profissionais da educação - FUNDEB - Principal";"Transferências";1164264,88
 2025-03-19;1112500101000000;"IPTU - Principal - Próprio";"IPTU";5355,25
@@ -3388,7 +3388,7 @@ data;codigo;descricao;categoria;valor_reais
 2025-04-15;1723500102000000;"Oficina Terapêutica - Saúde Mental";"Transferências";1500,00
 2025-04-15;1723500103000000;"Farmácia Básica";"Transferências";5355,04
 2025-04-15;1723500104000000;"PIAPS - (ESF, EAP, ESB)";"Transferências";27200,00
-2025-04-15;1723500115000000;"Saúde Mental - Port.307/2007";"Transferências";12000,00
+2025-04-15;1723500115000000;"Programa Qualifica Vigilância RS";"Transferências";12000,00
 2025-04-15;1724990103010000;"Programa de atendimento à criança - PIM";"Transferências";9282,00
 2025-04-15;1751500100000000;"Transferências de recursos do fundo de manutenção e desenvolvimento da educação básica e de valorização dos profissionais da educação - FUNDEB - Principal";"Transferências";679781,03
 2025-04-15;1999992304000000;"Receitas decorrentes do recebimento de certidão - título executivo do tce - Dívida Ativa";"Outras receitas";1402,37
@@ -4591,7 +4591,7 @@ data;codigo;descricao;categoria;valor_reais
 2025-05-16;1723500102000000;"Oficina Terapêutica - Saúde Mental";"Transferências";1500,00
 2025-05-16;1723500103000000;"Farmácia Básica";"Transferências";5355,04
 2025-05-16;1723500104000000;"PIAPS - (ESF, EAP, ESB)";"Transferências";27200,00
-2025-05-16;1723500115000000;"Saúde Mental - Port.307/2007";"Transferências";12000,00
+2025-05-16;1723500115000000;"Programa Qualifica Vigilância RS";"Transferências";12000,00
 2025-05-16;1724990103010000;"Programa de atendimento à criança - PIM";"Transferências";9594,00
 2025-05-19;1112500101000000;"IPTU - Principal - Próprio";"IPTU";680,11
 2025-05-19;1112500102000000;"IPTU - Principal - MDE";"IPTU";283,39
@@ -5824,7 +5824,7 @@ data;codigo;descricao;categoria;valor_reais
 2025-06-17;1721520104000000;"Cota-Parte do IPI - Municípios - Principal - FUNDEB";"Transferências";0,00
 2025-06-17;1723500102000000;"Oficina Terapêutica - Saúde Mental";"Transferências";1500,00
 2025-06-17;1723500103000000;"Farmácia Básica";"Transferências";5355,04
-2025-06-17;1723500115000000;"Saúde Mental - Port.307/2007";"Transferências";12000,00
+2025-06-17;1723500115000000;"Programa Qualifica Vigilância RS";"Transferências";12000,00
 2025-06-17;1724990103010000;"Programa de atendimento à criança - PIM";"Transferências";9828,00
 2025-06-17;1751500100000000;"Transferências de recursos do fundo de manutenção e desenvolvimento da educação básica e de valorização dos profissionais da educação - FUNDEB - Principal";"Transferências";1235679,43
 2025-06-18;1112500101000000;"IPTU - Principal - Próprio";"IPTU";1107,89
@@ -6994,7 +6994,7 @@ data;codigo;descricao;categoria;valor_reais
 2025-07-15;1723500102000000;"Oficina Terapêutica - Saúde Mental";"Transferências";1500,00
 2025-07-15;1723500103000000;"Farmácia Básica";"Transferências";5355,04
 2025-07-15;1723500104000000;"PIAPS - (ESF, EAP, ESB)";"Transferências";27200,00
-2025-07-15;1723500115000000;"Saúde Mental - Port.307/2007";"Transferências";12000,00
+2025-07-15;1723500115000000;"Programa Qualifica Vigilância RS";"Transferências";12000,00
 2025-07-15;1723500124000000;"Programa Inverno Gaúcho";"Transferências";30000,00
 2025-07-15;1724990103010000;"Programa de atendimento à criança - PIM";"Transferências";9984,00
 2025-07-15;1751500100000000;"Transferências de recursos do fundo de manutenção e desenvolvimento da educação básica e de valorização dos profissionais da educação - FUNDEB - Principal";"Transferências";500666,75
@@ -8250,7 +8250,7 @@ data;codigo;descricao;categoria;valor_reais
 2025-08-15;1723500102000000;"Oficina Terapêutica - Saúde Mental";"Transferências";1500,00
 2025-08-15;1723500103000000;"Farmácia Básica";"Transferências";5355,04
 2025-08-15;1723500104000000;"PIAPS - (ESF, EAP, ESB)";"Transferências";21250,00
-2025-08-15;1723500115000000;"Saúde Mental - Port.307/2007";"Transferências";12000,00
+2025-08-15;1723500115000000;"Programa Qualifica Vigilância RS";"Transferências";12000,00
 2025-08-15;1724990103010000;"Programa de atendimento à criança - PIM";"Transferências";9750,00
 2025-08-15;2221010102020000;"Terrenos";"Outras receitas";480,00
 2025-08-18;1112500101000000;"IPTU - Principal - Próprio";"IPTU";1084,15
@@ -9544,7 +9544,7 @@ data;codigo;descricao;categoria;valor_reais
 2025-09-16;1723500102000000;"Oficina Terapêutica - Saúde Mental";"Transferências";1500,00
 2025-09-16;1723500103000000;"Farmácia Básica";"Transferências";5355,04
 2025-09-16;1723500104000000;"PIAPS - (ESF, EAP, ESB)";"Transferências";21250,00
-2025-09-16;1723500115000000;"Saúde Mental - Port.307/2007";"Transferências";12000,00
+2025-09-16;1723500115000000;"Programa Qualifica Vigilância RS";"Transferências";12000,00
 2025-09-16;1724990103010000;"Programa de atendimento à criança - PIM";"Transferências";8424,00
 2025-09-16;1751500100000000;"Transferências de recursos do fundo de manutenção e desenvolvimento da educação básica e de valorização dos profissionais da educação - FUNDEB - Principal";"Transferências";572258,26
 2025-09-16;1922990104000000;"Restituição pelo pagamento indevido - Principal";"Outras receitas";149,00
@@ -10750,7 +10750,7 @@ data;codigo;descricao;categoria;valor_reais
 2025-10-16;1723500102000000;"Oficina Terapêutica - Saúde Mental";"Transferências";1500,00
 2025-10-16;1723500103000000;"Farmácia Básica";"Transferências";5355,04
 2025-10-16;1723500104000000;"PIAPS - (ESF, EAP, ESB)";"Transferências";21250,00
-2025-10-16;1723500115000000;"Saúde Mental - Port.307/2007";"Transferências";12000,00
+2025-10-16;1723500115000000;"Programa Qualifica Vigilância RS";"Transferências";12000,00
 2025-10-16;1724990103010000;"Programa de atendimento à criança - PIM";"Transferências";9750,00
 2025-10-17;1112500101000000;"IPTU - Principal - Próprio";"IPTU";487,82
 2025-10-17;1112500102000000;"IPTU - Principal - MDE";"IPTU";203,28
@@ -12054,7 +12054,7 @@ data;codigo;descricao;categoria;valor_reais
 2025-11-17;1723500102000000;"Oficina Terapêutica - Saúde Mental";"Transferências";1500,00
 2025-11-17;1723500103000000;"Farmácia Básica";"Transferências";5355,04
 2025-11-17;1723500104000000;"PIAPS - (ESF, EAP, ESB)";"Transferências";21250,00
-2025-11-17;1723500115000000;"Saúde Mental - Port.307/2007";"Transferências";12000,00
+2025-11-17;1723500115000000;"Programa Qualifica Vigilância RS";"Transferências";12000,00
 2025-11-17;1723500125000000;"Programa Transporte Eletivo - Port. SES 976/25";"Transferências";8738,80
 2025-11-17;1724990103010000;"Programa de atendimento à criança - PIM";"Transferências";9672,00
 2025-11-17;1999992199000000;"Outras receitas não arrecadadas e não projetadas pela rfb - primárias - Principal";"Outras receitas";3655,00
@@ -13224,7 +13224,7 @@ data;codigo;descricao;categoria;valor_reais
 2025-12-16;1723500102000000;"Oficina Terapêutica - Saúde Mental";"Transferências";1500,00
 2025-12-16;1723500103000000;"Farmácia Básica";"Transferências";5355,04
 2025-12-16;1723500104000000;"PIAPS - (ESF, EAP, ESB)";"Transferências";21250,00
-2025-12-16;1723500115000000;"Saúde Mental - Port.307/2007";"Transferências";12000,00
+2025-12-16;1723500115000000;"Programa Qualifica Vigilância RS";"Transferências";12000,00
 2025-12-16;1723500125000000;"Programa Transporte Eletivo - Port. SES 976/25";"Transferências";8738,80
 2025-12-16;1724990103010000;"Programa de atendimento à criança - PIM";"Transferências";9672,00
 2025-12-16;1999992304000000;"Receitas decorrentes do recebimento de certidão - título executivo do tce - Dívida Ativa";"Outras receitas";1226,10
