@@ -1,11 +1,11 @@
 {
-  "coletado_em": "2026-12-20T12:14:50-03:00",
+  "coletado_em": "2026-12-21T15:56:08-03:00",
   "fonte": {
     "portal": "https://transparencia.abase.com.br/home/apvqyIT7vjY=",
     "api": "https://apitransparencia.abase.com.br/",
     "entidade": 0
   },
-  "ultimo_lancamento": "2026-12-18",
+  "ultimo_lancamento": "2026-12-21",
   "anos": [
     2025,
     2026
@@ -130,8 +130,8 @@
         "ok": true
       },
       "12": {
-        "soma": 1038624344,
-        "totalizador": 1038624344,
+        "soma": 1054244502,
+        "totalizador": 1054244502,
         "ok": true
       }
     }
@@ -140,12 +140,12 @@
     "receitas/2025.json": "sha256:9dd4eb9fcf2f6e36f4fc64641e3b4e0132e226a0bc785f83ac73a0de4df956b9",
     "receitas/2025.csv": "sha256:3704afffd14ffe599228fcf33293cb743ca82b8775b47897e89f15180a8aeaf7",
     "totais/2025.json": "sha256:084d2af37c2f062bbf5d99053894b29c056e3ba26f2f695bef370c49fdeec98b",
-    "receitas/2026.json": "sha256:e5dbbe2e21571aaca974e5fcfe89aac3e8b08b013d570a657da95130715332a3",
-    "receitas/2026.csv": "sha256:3591c08bb7184fef6a62638cb3236d879e316375e90906dce7ae8de2cbe9ca9c",
-    "totais/2026.json": "sha256:26a0dda6abe76d33ebba944e33ad0e287090fda92332bb57fbcd0a437cf808fb",
+    "receitas/2026.json": "sha256:989198d5b6f7136e01982575e1823bef378554f1d3970dd52038f814b2df500a",
+    "receitas/2026.csv": "sha256:61b682715817ed3b49bd94db104a6565ce7b30c5eb412912e3547cdc7f93c55a",
+    "totais/2026.json": "sha256:7cbdeebaa4afcfa03de9cc744d8dedbae2adf9766a185b2c910b4836d29d61ea",
     "codigos.json": "sha256:59dd36f5a8049901e3e527cd93345457f47b742ada73536985bb3335a53cab62",
     "populacao.json": "sha256:53ef5d5b7e24fbf228a861462f830b75f820a11a989cac4a858aef28a16bdd92",
-    "historico-alteracoes.json": "sha256:3a811a3477404f57008f6cd0cceb6e924413f97f79626e113269c9717fa0f47e",
-    "site.json": "sha256:229f4393a6478a52ad57f0f35f1e33e81f0fefb69e54d0ac982e34961492c136"
+    "historico-alteracoes.json": "sha256:514c1ce164d949e0cb7ab68bbc406a4b9ebd06f5015437bf8a237a7fad217bb7",
+    "site.json": "sha256:d790d20d7dcd876803defe2d2657367c780c4cd46ae076c7fb00cf8b348b2c4b"
   }
 }
