@@ -9294,7 +9294,7 @@ data;codigo;descricao;categoria;valor_reais
 2026-12-18;1122010403000000;"Taxa de Incêndio - Multas e Juros Dívida Ativa";"Taxas";231,33
 2026-12-18;1122530300000000;"Taxa pela prestação de serviços de limpeza pública e manejo de resíduos sólidos. - Dívida Ativa";"Taxas";1048,24
 2026-12-18;1122530400000000;"Taxa pela prestação de serviços de limpeza pública e manejo de resíduos sólidos. - Multas e Juros de Mora da Dívida Ativa";"Taxas";270,67
-2026-12-18;1321011104010000;"Rendimentos - Livre";"Outras receitas";41592,84
+2026-12-18;1321011104010000;"Rendimentos - Livre";"Outras receitas";20796,42
 2026-12-18;1411010100000000;"Receita agropecuária - Principal";"Outras receitas";285,95
 2026-12-18;1411010300000000;"Receita agropecuária - Dívida Ativa";"Outras receitas";9,34
 2026-12-18;1411010400000000;"Receita agropecuária - Multas e Juros de Mora da Dívida Ativa";"Outras receitas";2,11
@@ -9306,31 +9306,36 @@ data;codigo;descricao;categoria;valor_reais
 2026-12-18;1721510101000000;"Cota-Parte do IPVA - Principal - PRÓPRIO";"Transferências";113240,94
 2026-12-18;1751500100000000;"Transferências de recursos do fundo de manutenção e desenvolvimento da educação básica e de valorização dos profissionais da educação - FUNDEB - Principal";"Transferências";222727,07
 2026-12-18;1922990199990000;"Outras Restituições";"Outras receitas";216931,18
-2026-12-21;1112500101000000;"IPTU - Principal - Próprio";"IPTU";1709,86
-2026-12-21;1112500201000000;"IPTU - Multas e Juros - Próprio";"IPTU";149,57
-2026-12-21;1112500301000000;"IPTU - Dívida Ativa - Próprio";"IPTU";423,10
-2026-12-21;1112500401000000;"IPTU - Multas e Juros Dívida Ativa - Próprio";"IPTU";87,58
+2026-12-21;1112500101000000;"IPTU - Principal - Próprio";"IPTU";3579,85
+2026-12-21;1112500201000000;"IPTU - Multas e Juros - Próprio";"IPTU";312,99
+2026-12-21;1112500301000000;"IPTU - Dívida Ativa - Próprio";"IPTU";610,01
+2026-12-21;1112500401000000;"IPTU - Multas e Juros Dívida Ativa - Próprio";"IPTU";114,74
 2026-12-21;1113034101010000;"IRRF - Outros Rendimentos - PRÓPRIO";"IRRF";734,58
-2026-12-21;1114511101000000;"ISS - Próprio";"ISS";7902,90
-2026-12-21;1114511201000000;"ISS - Multas e Juros - Próprio";"ISS";128,92
+2026-12-21;1114511101000000;"ISS - Próprio";"ISS";26251,47
+2026-12-21;1114511201000000;"ISS - Multas e Juros - Próprio";"ISS";348,51
 2026-12-21;1114511301000000;"ISS - Dívida Ativa - Próprio";"ISS";97,50
 2026-12-21;1114511401000000;"ISS - Multas e Juros Dívida Ativa - Próprio";"ISS";33,99
-2026-12-21;1121010102000000;"Taxa de Licença para Execução de Obras - Principal";"Taxas";571,94
-2026-12-21;1121010104000000;"Taxa de Vistoria Sanitária de Obras - Principal";"Taxas";1095,73
+2026-12-21;1121010101000000;"Taxa de Licença Func.Est.Com.,Ind e Serviços - Principal";"Taxas";451,50
+2026-12-21;1121010102000000;"Taxa de Licença para Execução de Obras - Principal";"Taxas";632,14
+2026-12-21;1121010104000000;"Taxa de Vistoria Sanitária de Obras - Principal";"Taxas";1149,43
 2026-12-21;1121010105000000;"Taxa de Vistoria e Fiscalização - Principal";"Taxas";270,90
+2026-12-21;1121010106000000;"Taxa de Controle e Fiscal. Ambiental - Principal";"Taxas";483,53
 2026-12-21;1121010107000000;"Taxa de Vistoria e Inspeção Sanitária";"Taxas";3612,00
+2026-12-21;1121010202000000;"Taxa de Licença para Execução de Obras - Multas e Juros";"Taxas";4,21
+2026-12-21;1121010204000000;"Taxa de Vistoria Sanitária de Obras - Multas e Juros";"Taxas";3,76
 2026-12-21;1121010205000000;"Taxa de Vistoria e Fiscalização - Multas e Juros";"Taxas";24,39
 2026-12-21;1121010305000000;"Taxa de Vistoria e Fiscalização - Dívida Ativa";"Taxas";5,04
 2026-12-21;1121010405000000;"Taxa de Vistoria e Fiscalização - Multas e Juros Dívida Ativa";"Taxas";1,34
-2026-12-21;1122010102000000;"Taxa de Expediente - Principal";"Taxas";108,36
-2026-12-21;1122010103000000;"Taxa de Incêndio - Principal";"Taxas";606,52
-2026-12-21;1122010203000000;"Taxa de Incêndio - Multas e Juros";"Taxas";53,74
-2026-12-21;1122010303000000;"Taxa de Incêndio - Dívida Ativa";"Taxas";184,32
-2026-12-21;1122010403000000;"Taxa de Incêndio - Multas e Juros Dívida Ativa";"Taxas";74,39
-2026-12-21;1122530100000000;"Taxa pela prestação de serviços de limpeza pública e manejo de resíduos sólidos. - Principal";"Taxas";1038,45
-2026-12-21;1122530200000000;"Taxa pela prestação de serviços de limpeza pública e manejo de resíduos sólidos. - Multas e Juros de Mora";"Taxas";90,98
-2026-12-21;1122530300000000;"Taxa pela prestação de serviços de limpeza pública e manejo de resíduos sólidos. - Dívida Ativa";"Taxas";246,11
-2026-12-21;1122530400000000;"Taxa pela prestação de serviços de limpeza pública e manejo de resíduos sólidos. - Multas e Juros de Mora da Dívida Ativa";"Taxas";60,83
+2026-12-21;1122010102000000;"Taxa de Expediente - Principal";"Taxas";216,72
+2026-12-21;1122010103000000;"Taxa de Incêndio - Principal";"Taxas";617,05
+2026-12-21;1122010202000000;"Taxa de Expediente - Multas e Juros";"Taxas";4,37
+2026-12-21;1122010203000000;"Taxa de Incêndio - Multas e Juros";"Taxas";54,68
+2026-12-21;1122010303000000;"Taxa de Incêndio - Dívida Ativa";"Taxas";232,78
+2026-12-21;1122010403000000;"Taxa de Incêndio - Multas e Juros Dívida Ativa";"Taxas";94,78
+2026-12-21;1122530100000000;"Taxa pela prestação de serviços de limpeza pública e manejo de resíduos sólidos. - Principal";"Taxas";1083,60
+2026-12-21;1122530200000000;"Taxa pela prestação de serviços de limpeza pública e manejo de resíduos sólidos. - Multas e Juros de Mora";"Taxas";94,81
+2026-12-21;1122530300000000;"Taxa pela prestação de serviços de limpeza pública e manejo de resíduos sólidos. - Dívida Ativa";"Taxas";395,24
+2026-12-21;1122530400000000;"Taxa pela prestação de serviços de limpeza pública e manejo de resíduos sólidos. - Multas e Juros de Mora da Dívida Ativa";"Taxas";82,18
 2026-12-21;1321011101040000;"Rendimentos - PDDE";"Outras receitas";1,05
 2026-12-21;1321011101050000;"Rendimentos - PNATE";"Outras receitas";887,41
 2026-12-21;1321011101100000;"Rendimentos - FNDE Equipamentos";"Outras receitas";9,06
@@ -9363,3 +9368,112 @@ data;codigo;descricao;categoria;valor_reais
 2026-12-21;1611010401000000;"Serviços Agropecuários - Divida Ativa - Multas e Juros";"Outras receitas";28,19
 2026-12-21;1719990125000000;"Ministério Integr. Desenv. Regional - Portaria 3156/26";"Transferências";637,29
 2026-12-21;1721510101000000;"Cota-Parte do IPVA - Principal - PRÓPRIO";"Transferências";85494,53
+2026-12-22;1112500101000000;"IPTU - Principal - Próprio";"IPTU";744,09
+2026-12-22;1112500201000000;"IPTU - Multas e Juros - Próprio";"IPTU";64,70
+2026-12-22;1112500301000000;"IPTU - Dívida Ativa - Próprio";"IPTU";2673,40
+2026-12-22;1112500401000000;"IPTU - Multas e Juros Dívida Ativa - Próprio";"IPTU";552,19
+2026-12-22;1112530101000000;"ITBI - Próprio";"ITBI";2852,83
+2026-12-22;1113031102010000;"IRRF sobre Rendimentos do Trabalho - Principal - Ativos/Inativos do Poder Legislativo - PRÓPRIO";"IRRF";17914,74
+2026-12-22;1113034101010000;"IRRF - Outros Rendimentos - PRÓPRIO";"IRRF";1106,49
+2026-12-22;1113034102010000;"IRRF - Outros Rendimentos - Principal - Poder Legislativo - PRÓPRIO";"IRRF";1520,12
+2026-12-22;1114511101000000;"ISS - Próprio";"ISS";2324,42
+2026-12-22;1114511201000000;"ISS - Multas e Juros - Próprio";"ISS";10,62
+2026-12-22;1121010102000000;"Taxa de Licença para Execução de Obras - Principal";"Taxas";60,20
+2026-12-22;1121010104000000;"Taxa de Vistoria Sanitária de Obras - Principal";"Taxas";69,62
+2026-12-22;1122010102000000;"Taxa de Expediente - Principal";"Taxas";108,36
+2026-12-22;1122010103000000;"Taxa de Incêndio - Principal";"Taxas";52,67
+2026-12-22;1122010203000000;"Taxa de Incêndio - Multas e Juros";"Taxas";4,73
+2026-12-22;1122010303000000;"Taxa de Incêndio - Dívida Ativa";"Taxas";645,35
+2026-12-22;1122010403000000;"Taxa de Incêndio - Multas e Juros Dívida Ativa";"Taxas";246,96
+2026-12-22;1122530100000000;"Taxa pela prestação de serviços de limpeza pública e manejo de resíduos sólidos. - Principal";"Taxas";225,75
+2026-12-22;1122530200000000;"Taxa pela prestação de serviços de limpeza pública e manejo de resíduos sólidos. - Multas e Juros de Mora";"Taxas";19,36
+2026-12-22;1122530300000000;"Taxa pela prestação de serviços de limpeza pública e manejo de resíduos sólidos. - Dívida Ativa";"Taxas";2652,88
+2026-12-22;1122530400000000;"Taxa pela prestação de serviços de limpeza pública e manejo de resíduos sólidos. - Multas e Juros de Mora da Dívida Ativa";"Taxas";616,21
+2026-12-22;1321011101010000;"Rendimentos - MDE";"Outras receitas";429,33
+2026-12-22;1321011101180000;"Rendimentos - Transporte Escolar";"Outras receitas";1730,03
+2026-12-22;1321011102010000;"Rendimentos - ASPS";"Outras receitas";468,08
+2026-12-22;1321011102020000;"Rendimentos - Farmácia Básica";"Outras receitas";76,33
+2026-12-22;1321011102030000;"Rendimentos - PIM";"Outras receitas";314,38
+2026-12-22;1321011102040000;"Rendimentos Oficina Terapêutica";"Outras receitas";303,36
+2026-12-22;1321011102060000;"Rendimentos - Equipamentos UBS";"Outras receitas";589,62
+2026-12-22;1321011102070000;"Rendimentos - Atenção Primária Estado";"Outras receitas";271,69
+2026-12-22;1321011102080000;"Rendimentos - Sociodemográfico";"Outras receitas";984,25
+2026-12-22;1321011102090000;"Rendimentos - Farmácia Cuidar Mais";"Outras receitas";596,61
+2026-12-22;1321011102110000;"Rendimentos - Saúde Mental";"Outras receitas";114,83
+2026-12-22;1321011102120000;"Rendimentos - SIA/SUS";"Outras receitas";1299,91
+2026-12-22;1321011102130000;"Rendimentos - PACS Agentes Comun";"Outras receitas";887,00
+2026-12-22;1321011102150000;"Rendimentos - Vigilância Saúde";"Outras receitas";827,21
+2026-12-22;1321011102160000;"Rendimentos - Vigilância Sanitária";"Outras receitas";168,26
+2026-12-22;1321011102170000;"Rendimentos - Assistência Farmacêutica";"Outras receitas";1078,51
+2026-12-22;1321011102180000;"Rendimentos - Estruturação Especializada";"Outras receitas";1555,82
+2026-12-22;1321011102200000;"Rendimentos - Incentivo Financeiro";"Outras receitas";1689,24
+2026-12-22;1321011102210000;"Rendimentos - Piso da Enfermagem";"Outras receitas";287,64
+2026-12-22;1321011102230000;"Rendimentos - Qualifica Vigilância";"Outras receitas";349,48
+2026-12-22;1321011102240000;"Rendimentos - APS Port 8722/2024";"Outras receitas";105,74
+2026-12-22;1321011102270000;"Rendimentos - AT Especializada";"Outras receitas";4667,45
+2026-12-22;1321011102280000;"Rendimentos - Vigilância em Saúde";"Outras receitas";1283,22
+2026-12-22;1321011102290000;"Rendimentos - Portaria 7287/25";"Outras receitas";284,85
+2026-12-22;1321011102300000;"Rendimentos - Construção UBS";"Outras receitas";24893,05
+2026-12-22;1321011102330000;"Rendimentos - Transporte Eletivo";"Outras receitas";1053,41
+2026-12-22;1321011102360000;"Rendimentos - Saúde Mental";"Outras receitas";287,98
+2026-12-22;1321011102370000;"Rendimentos - Portaria 200/25";"Outras receitas";411,68
+2026-12-22;1321011102380000;"Rendimentos - Portaria 9402/2025";"Outras receitas";1519,04
+2026-12-22;1321011102390000;"Rendimentos - FME - Farmácia Especial";"Outras receitas";639,00
+2026-12-22;1321011102400000;"Rendimentos - Portaria SES 1228/25";"Outras receitas";899,65
+2026-12-22;1321011102410000;"Rendimentos - Rede Bem Cuidar";"Outras receitas";377,05
+2026-12-22;1321011102430000;"Rendimentos - PORTARIA 7769/25";"Outras receitas";1059,50
+2026-12-22;1321011102440000;"Rendimentos - E. P. 202637180001 - MARCIO BIOLCHI";"Outras receitas";2589,11
+2026-12-22;1321011102450000;"Rendimentos - E. P. - 202643080002 - ANY ORTIZ";"Outras receitas";1842,01
+2026-12-22;1321011102460000;"Rendimentos - E. P. - 202640730002 - SANDERSON";"Outras receitas";2972,34
+2026-12-22;1321011102470000;"Rendimentos - E. P. - 202620230008 PAULO PAIM";"Outras receitas";1487,56
+2026-12-22;1321011102480000;"Rendimentos - E. P. 202628670002-MARCON";"Outras receitas";1182,32
+2026-12-22;1321011102490000;"Rendimentos - E. P. - 1744 AIRTON ARTUS";"Outras receitas";1117,72
+2026-12-22;1321011102500000;"Rendimentos - E. P. 1871 ELTON WEBER";"Outras receitas";864,56
+2026-12-22;1321011102510000;"Rendimentos - E. P. 2173 ADÃO PRETTO";"Outras receitas";168,59
+2026-12-22;1321011102520000;"Rendimentos - E. P. 1653 ELIZANDRO SABINO";"Outras receitas";1061,00
+2026-12-22;1321011102530000;"Rendimentos - E. P. 740 DELEGADO ZUCCO";"Outras receitas";2367,02
+2026-12-22;1321011102540000;"Rendimentos - Portaria GM/MS 11.699/26";"Outras receitas";4913,95
+2026-12-22;1321011103010000;"Rendimentos - FUNDICA";"Outras receitas";1287,70
+2026-12-22;1321011103090000;"Rendimentos - PVAC CUSTEIO";"Outras receitas";717,53
+2026-12-22;1321011103150000;"Rendimentos - Construção CRAS";"Outras receitas";3206,05
+2026-12-22;1321011103160000;"Rendimentos - PGE Mulher";"Outras receitas";569,50
+2026-12-22;1321011104010000;"Rendimentos - Livre";"Outras receitas";52444,86
+2026-12-22;1321011104040000;"Rendimentos - Multas de Transito";"Outras receitas";14,68
+2026-12-22;1321011104050000;"Rendimentos - Alienação de Bens";"Outras receitas";3914,12
+2026-12-22;1321011104060000;"Rendimentos - Iluminação Pública";"Outras receitas";3395,60
+2026-12-22;1321011104070000;"Rendimentos - Sistema Esgoto Sanitário";"Outras receitas";11776,48
+2026-12-22;1321011104080000;"Rendimentos - Emenda Parlamentar - Retro";"Outras receitas";343,17
+2026-12-22;1321011104090000;"Rendimentos - Emenda Parlamentar Praça";"Outras receitas";89,52
+2026-12-22;1321011104100000;"Rendimentos - Emenda Parl";"Outras receitas";377,48
+2026-12-22;1321011104110000;"Rendimentos - Emenda Parl";"Outras receitas";230,49
+2026-12-22;1321011104120000;"Rendimentos - Emenda Parl";"Outras receitas";447,55
+2026-12-22;1321011104130000;"Rendimentos - Emenda Parl";"Outras receitas";197,65
+2026-12-22;1321011104140000;"Rendimentos - Emenda Parl";"Outras receitas";154,73
+2026-12-22;1321011104150000;"Rendimentos - Emenda Parl";"Outras receitas";49,23
+2026-12-22;1321011104160000;"Rendimentos - Emenda Parl";"Outras receitas";282,09
+2026-12-22;1321011104170000;"Rendimentos - Praça Boa Esperança";"Outras receitas";1408,74
+2026-12-22;1321011104180000;"Rendimentos - Emenda Parl";"Outras receitas";150,57
+2026-12-22;1321011104190000;"Rendimentos - Emenda Parl";"Outras receitas";199,96
+2026-12-22;1321011104200000;"Rendimentos - Emenda Parl.";"Outras receitas";80,95
+2026-12-22;1321011104210000;"Rendimentos - Emenda Parl";"Outras receitas";190,28
+2026-12-22;1321011104220000;"Rendimentos - Urbanismo/Infraestrutura";"Outras receitas";3138,76
+2026-12-22;1321011104240000;"Rendimentos - Finisa III";"Outras receitas";8488,01
+2026-12-22;1321011104250000;"Rendimentos - Emenda Pompeu Mattos";"Outras receitas";109,16
+2026-12-22;1321011104260000;"Rendimentos - Emenda Giovani Cherini";"Outras receitas";4690,53
+2026-12-22;1321011104270000;"Rendimentos - Pompeu Mattos";"Outras receitas";343,84
+2026-12-22;1321011104310000;"Rendimentos - Placas Solares";"Outras receitas";2973,23
+2026-12-22;1321011104320000;"Rendimentos - Emenda Parlm/Arquibancada Rolantchê";"Outras receitas";34,68
+2026-12-22;1321011104350000;"Rendimentos - Emenda Patrícia Alba";"Outras receitas";631,44
+2026-12-22;1321011104490000;"Rendimentos - RS Qualifica I";"Outras receitas";1021,65
+2026-12-22;1321011104500000;"Rendimentos - Portaria SEMA 128/26 - FUMBEA-RS";"Outras receitas";871,38
+2026-12-22;1321011104510000;"Rendimentos - Convênio FPE - 1649/26";"Outras receitas";1935,43
+2026-12-22;1321011104520000;"Rendimentos - Convênio FPE - 1730/2026 - Projeto Melhores Amigos";"Outras receitas";2422,07
+2026-12-22;1321011104530000;"Rendimentos - Convênio FPE - 1179/26";"Outras receitas";2427,45
+2026-12-22;1321011104540000;"Rendimentos - Convênio FPE - 5033/25";"Outras receitas";77190,45
+2026-12-22;1321011104550000;"Rendimentos - Convênio FPE - 3058/24 - Desvio Rodoviário";"Outras receitas";26,58
+2026-12-22;1321012100000000;"Remuneração de depósitos bancários - salário-educação - Principal";"Outras receitas";2135,96
+2026-12-22;1721500101000000;"Cota-parte do ICMS - Próprio";"Transferências";575645,88
+2026-12-22;1721510101000000;"Cota-Parte do IPVA - Principal - PRÓPRIO";"Transferências";116216,53
+2026-12-22;1721520101000000;"Cota-Parte do IPI - Municípios - Principal - PRÓPRIO";"Transferências";3340,05
+2026-12-22;1751500100000000;"Transferências de recursos do fundo de manutenção e desenvolvimento da educação básica e de valorização dos profissionais da educação - FUNDEB - Principal";"Transferências";1025838,82
+2026-12-22;2419510112000000;"Emenda Parlamentar nº 202636660011 - Pompeu de Mattos";"Transferências";7247,25

@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "coletado_em": "2026-12-21T15:56:08-03:00",
-  "ultimo_lancamento": "2026-12-21",
+  "coletado_em": "2026-12-22T13:45:05-03:00",
+  "ultimo_lancamento": "2026-12-22",
   "fonte": {
     "portal": "https://transparencia.abase.com.br/home/apvqyIT7vjY=",
     "portalReceitas": "https://transparencia.abase.com.br/receitas/apvqyIT7vjY=",
@@ -4016,6 +4016,190 @@
       "codigo": "1751500100000000",
       "antes": 183213327,
       "depois": 165896797
+    },
+    {
+      "detectado_em": "2026-12-22",
+      "ano": 2026,
+      "mes": 12,
+      "codigo": "1112500101000000",
+      "antes": 3790998,
+      "depois": 3977997
+    },
+    {
+      "detectado_em": "2026-12-22",
+      "ano": 2026,
+      "mes": 12,
+      "codigo": "1112500201000000",
+      "antes": 326176,
+      "depois": 342518
+    },
+    {
+      "detectado_em": "2026-12-22",
+      "ano": 2026,
+      "mes": 12,
+      "codigo": "1112500301000000",
+      "antes": 11562874,
+      "depois": 11581565
+    },
+    {
+      "detectado_em": "2026-12-22",
+      "ano": 2026,
+      "mes": 12,
+      "codigo": "1112500401000000",
+      "antes": 2206618,
+      "depois": 2209334
+    },
+    {
+      "detectado_em": "2026-12-22",
+      "ano": 2026,
+      "mes": 12,
+      "codigo": "1114511101000000",
+      "antes": 45559967,
+      "depois": 47394824
+    },
+    {
+      "detectado_em": "2026-12-22",
+      "ano": 2026,
+      "mes": 12,
+      "codigo": "1114511201000000",
+      "antes": 351047,
+      "depois": 373006
+    },
+    {
+      "detectado_em": "2026-12-22",
+      "ano": 2026,
+      "mes": 12,
+      "codigo": "1121010101000000",
+      "antes": 150500,
+      "depois": 195650
+    },
+    {
+      "detectado_em": "2026-12-22",
+      "ano": 2026,
+      "mes": 12,
+      "codigo": "1121010102000000",
+      "antes": 205375,
+      "depois": 211395
+    },
+    {
+      "detectado_em": "2026-12-22",
+      "ano": 2026,
+      "mes": 12,
+      "codigo": "1121010104000000",
+      "antes": 266879,
+      "depois": 272249
+    },
+    {
+      "detectado_em": "2026-12-22",
+      "ano": 2026,
+      "mes": 12,
+      "codigo": "1121010106000000",
+      "antes": 534436,
+      "depois": 582789
+    },
+    {
+      "detectado_em": "2026-12-22",
+      "ano": 2026,
+      "mes": 12,
+      "codigo": "1121010202000000",
+      "antes": 126,
+      "depois": 547
+    },
+    {
+      "detectado_em": "2026-12-22",
+      "ano": 2026,
+      "mes": 12,
+      "codigo": "1121010204000000",
+      "antes": 217,
+      "depois": 593
+    },
+    {
+      "detectado_em": "2026-12-22",
+      "ano": 2026,
+      "mes": 12,
+      "codigo": "1122010102000000",
+      "antes": 503359,
+      "depois": 514195
+    },
+    {
+      "detectado_em": "2026-12-22",
+      "ano": 2026,
+      "mes": 12,
+      "codigo": "1122010103000000",
+      "antes": 214162,
+      "depois": 215215
+    },
+    {
+      "detectado_em": "2026-12-22",
+      "ano": 2026,
+      "mes": 12,
+      "codigo": "1122010202000000",
+      "antes": 1322,
+      "depois": 1759
+    },
+    {
+      "detectado_em": "2026-12-22",
+      "ano": 2026,
+      "mes": 12,
+      "codigo": "1122010203000000",
+      "antes": 18748,
+      "depois": 18842
+    },
+    {
+      "detectado_em": "2026-12-22",
+      "ano": 2026,
+      "mes": 12,
+      "codigo": "1122010303000000",
+      "antes": 789211,
+      "depois": 794057
+    },
+    {
+      "detectado_em": "2026-12-22",
+      "ano": 2026,
+      "mes": 12,
+      "codigo": "1122010403000000",
+      "antes": 450688,
+      "depois": 452727
+    },
+    {
+      "detectado_em": "2026-12-22",
+      "ano": 2026,
+      "mes": 12,
+      "codigo": "1122530100000000",
+      "antes": 609524,
+      "depois": 614039
+    },
+    {
+      "detectado_em": "2026-12-22",
+      "ano": 2026,
+      "mes": 12,
+      "codigo": "1122530200000000",
+      "antes": 51499,
+      "depois": 51882
+    },
+    {
+      "detectado_em": "2026-12-22",
+      "ano": 2026,
+      "mes": 12,
+      "codigo": "1122530300000000",
+      "antes": 1440705,
+      "depois": 1455618
+    },
+    {
+      "detectado_em": "2026-12-22",
+      "ano": 2026,
+      "mes": 12,
+      "codigo": "1122530400000000",
+      "antes": 300851,
+      "depois": 302986
+    },
+    {
+      "detectado_em": "2026-12-22",
+      "ano": 2026,
+      "mes": 12,
+      "codigo": "1321011104010000",
+      "antes": 4309488,
+      "depois": 2229846
     }
   ],
   "anos": {
@@ -5926,11 +6110,11 @@
     },
     "2026": {
       "ano": 2026,
-      "ate": "2026-12-21",
+      "ate": "2026-12-22",
       "mes_parcial": 12,
-      "arrecadado": 13627222999,
+      "arrecadado": 13829851177,
       "orcado": 14264000000,
-      "percentual": 95.54,
+      "percentual": 96.96,
       "por_mes": [
         1033599526,
         909962775,
@@ -5943,7 +6127,7 @@
         1062804445,
         997446127,
         1742699339,
-        1054244502
+        1256872680
       ],
       "municipal_por_mes": [
         80118998,
@@ -5957,16 +6141,16 @@
         146276359,
         145444513,
         106740502,
-        116391646
+        122066720
       ],
       "grupos": {
-        "municipal": 1732434943,
-        "fora": 11553523199,
-        "outras": 341264857
+        "municipal": 1738110017,
+        "fora": 11726352052,
+        "outras": 365389108
       },
       "categorias": {
         "iss": {
-          "total": 539417376,
+          "total": 541507696,
           "por_mes": [
             32717880,
             22805378,
@@ -5979,13 +6163,13 @@
             63482240,
             75394293,
             47596933,
-            46919559
+            49009879
           ],
           "codigos": [
             {
               "c": "1114511101000000",
               "d": "ISS - Próprio",
-              "v": 522653515
+              "v": 524720814
             },
             {
               "c": "1114511301000000",
@@ -5995,7 +6179,7 @@
             {
               "c": "1114511201000000",
               "d": "ISS - Multas e Juros - Próprio",
-              "v": 5568350
+              "v": 5591371
             },
             {
               "c": "1114511401000000",
@@ -6045,7 +6229,7 @@
           ]
         },
         "iptu": {
-          "total": 374971275,
+          "total": 375599461,
           "por_mes": [
             10710774,
             11988561,
@@ -6058,28 +6242,28 @@
             17186463,
             7722631,
             5465064,
-            17886666
+            18514852
           ],
           "codigos": [
             {
               "c": "1112500101000000",
               "d": "IPTU - Principal - Próprio",
-              "v": 275070789
+              "v": 275332197
             },
             {
               "c": "1112500301000000",
               "d": "IPTU - Dívida Ativa - Próprio",
-              "v": 85939943
+              "v": 86225974
             },
             {
               "c": "1112500401000000",
               "d": "IPTU - Multas e Juros Dívida Ativa - Próprio",
-              "v": 12482938
+              "v": 12540873
             },
             {
               "c": "1112500201000000",
               "d": "IPTU - Multas e Juros - Próprio",
-              "v": 1477605
+              "v": 1500417
             },
             {
               "c": "1112500102000000",
@@ -6124,7 +6308,7 @@
           ]
         },
         "itbi": {
-          "total": 87789433,
+          "total": 88074716,
           "por_mes": [
             4785787,
             5111500,
@@ -6137,13 +6321,13 @@
             7739803,
             9820302,
             4102515,
-            7159511
+            7444794
           ],
           "codigos": [
             {
               "c": "1112530101000000",
               "d": "ITBI - Próprio",
-              "v": 87193173
+              "v": 87478456
             },
             {
               "c": "1112530301000000",
@@ -6183,7 +6367,7 @@
           ]
         },
         "irrf": {
-          "total": 283910567,
+          "total": 285964702,
           "por_mes": [
             10812265,
             18943659,
@@ -6196,7 +6380,7 @@
             33954258,
             24591003,
             25530707,
-            24773085
+            26827220
           ],
           "codigos": [
             {
@@ -6207,17 +6391,17 @@
             {
               "c": "1113034101010000",
               "d": "IRRF - Outros Rendimentos - PRÓPRIO",
-              "v": 48725271
+              "v": 48835920
             },
             {
               "c": "1113031102010000",
               "d": "IRRF sobre Rendimentos do Trabalho - Principal - Ativos/Inativos do Poder Legislativo - PRÓPRIO",
-              "v": 5428443
+              "v": 7219917
             },
             {
               "c": "1113034102010000",
               "d": "IRRF - Outros Rendimentos - Principal - Poder Legislativo - PRÓPRIO",
-              "v": 1788609
+              "v": 1940621
             },
             {
               "c": "1113034101020000",
@@ -6242,7 +6426,7 @@
           ]
         },
         "taxas": {
-          "total": 289165676,
+          "total": 289782826,
           "por_mes": [
             8925388,
             18937850,
@@ -6255,18 +6439,18 @@
             11341565,
             11883653,
             9382412,
-            7515499
+            8132649
           ],
           "codigos": [
             {
               "c": "1122530100000000",
               "d": "Taxa pela prestação de serviços de limpeza pública e manejo de resíduos sólidos. - Principal",
-              "v": 99459459
+              "v": 99486549
             },
             {
               "c": "1122010103000000",
               "d": "Taxa de Incêndio - Principal",
-              "v": 40103538
+              "v": 40109858
             },
             {
               "c": "1121010107000000",
@@ -6276,12 +6460,12 @@
             {
               "c": "1122530300000000",
               "d": "Taxa pela prestação de serviços de limpeza pública e manejo de resíduos sólidos. - Dívida Ativa",
-              "v": 23561432
+              "v": 23841633
             },
             {
               "c": "1122010102000000",
               "d": "Taxa de Expediente - Principal",
-              "v": 20832129
+              "v": 20853801
             },
             {
               "c": "1121010105000000",
@@ -6291,22 +6475,22 @@
             {
               "c": "1121010102000000",
               "d": "Taxa de Licença para Execução de Obras - Principal",
-              "v": 14615325
+              "v": 14627365
             },
             {
               "c": "1122010303000000",
               "d": "Taxa de Incêndio - Dívida Ativa",
-              "v": 11413957
+              "v": 11483338
             },
             {
               "c": "1121010106000000",
               "d": "Taxa de Controle e Fiscal. Ambiental - Principal",
-              "v": 9238635
+              "v": 9286988
             },
             {
               "c": "1122010403000000",
               "d": "Taxa de Incêndio - Multas e Juros Dívida Ativa",
-              "v": 5493816
+              "v": 5520551
             },
             {
               "c": "1121010305000000",
@@ -6316,17 +6500,17 @@
             {
               "c": "1122530400000000",
               "d": "Taxa pela prestação de serviços de limpeza pública e manejo de resíduos sólidos. - Multas e Juros de Mora da Dívida Ativa",
-              "v": 3631780
+              "v": 3695536
             },
             {
               "c": "1121010101000000",
               "d": "Taxa de Licença Func.Est.Com.,Ind e Serviços - Principal",
-              "v": 3050205
+              "v": 3095355
             },
             {
               "c": "1121010104000000",
               "d": "Taxa de Vistoria Sanitária de Obras - Principal",
-              "v": 2329431
+              "v": 2341763
             },
             {
               "c": "1121010405000000",
@@ -6356,7 +6540,7 @@
             {
               "c": "1122530200000000",
               "d": "Taxa pela prestação de serviços de limpeza pública e manejo de resíduos sólidos. - Multas e Juros de Mora",
-              "v": 360698
+              "v": 363017
             },
             {
               "c": "1121010301000000",
@@ -6391,7 +6575,7 @@
             {
               "c": "1122010203000000",
               "d": "Taxa de Incêndio - Multas e Juros",
-              "v": 159621
+              "v": 160188
             },
             {
               "c": "1121010406000000",
@@ -6416,7 +6600,7 @@
             {
               "c": "1122010202000000",
               "d": "Taxa de Expediente - Multas e Juros",
-              "v": 44654
+              "v": 45091
             },
             {
               "c": "1121010401000000",
@@ -6431,12 +6615,12 @@
             {
               "c": "1121010202000000",
               "d": "Taxa de Licença para Execução de Obras - Multas e Juros",
-              "v": 11537
+              "v": 11958
             },
             {
               "c": "1121010204000000",
               "d": "Taxa de Vistoria Sanitária de Obras - Multas e Juros",
-              "v": 10650
+              "v": 11026
             }
           ]
         },
@@ -6529,7 +6713,7 @@
           ]
         },
         "transferencias": {
-          "total": 11553523199,
+          "total": 11726352052,
           "por_mes": [
             946527487,
             764188815,
@@ -6542,13 +6726,13 @@
             913045878,
             815316801,
             1622090193,
-            907296712
+            1080125565
           ],
           "codigos": [
             {
               "c": "1751500100000000",
               "d": "Transferências de recursos do fundo de manutenção e desenvolvimento da educação básica e de valorização dos profissionais da educação - FUNDEB - Principal",
-              "v": 3087078220
+              "v": 3189662102
             },
             {
               "c": "1711511101000000",
@@ -6558,7 +6742,7 @@
             {
               "c": "1721500101000000",
               "d": "Cota-parte do ICMS - Próprio",
-              "v": 1379097008
+              "v": 1436661596
             },
             {
               "c": "2422990104000000",
@@ -6573,7 +6757,7 @@
             {
               "c": "1721510101000000",
               "d": "Cota-Parte do IPVA - Principal - PRÓPRIO",
-              "v": 315296304
+              "v": 326917957
             },
             {
               "c": "1713501101000000",
@@ -6638,7 +6822,7 @@
             {
               "c": "2419510112000000",
               "d": "Emenda Parlamentar nº 202636660011 - Pompeu de Mattos",
-              "v": 41069644
+              "v": 41794369
             },
             {
               "c": "1713502104000000",
@@ -6733,7 +6917,7 @@
             {
               "c": "1721520101000000",
               "d": "Cota-Parte do IPI - Municípios - Principal - PRÓPRIO",
-              "v": 15072800
+              "v": 15406805
             },
             {
               "c": "1713501107000000",
@@ -7003,7 +7187,7 @@
           ]
         },
         "outras": {
-          "total": 341264857,
+          "total": 365389108,
           "por_mes": [
             6953041,
             55057952,
@@ -7016,13 +7200,13 @@
             3482208,
             36684813,
             13868644,
-            30556144
+            54680395
           ],
           "codigos": [
             {
               "c": "1321011104010000",
               "d": "Rendimentos - Livre",
-              "v": 56958371
+              "v": 60123215
             },
             {
               "c": "1921990100000000",
@@ -7045,19 +7229,19 @@
               "v": 22458000
             },
             {
+              "c": "1321011104540000",
+              "d": "Rendimentos - Convênio FPE - 5033/25",
+              "v": 19212748
+            },
+            {
               "c": "1321011102300000",
               "d": "Rendimentos - Construção UBS",
-              "v": 15157263
+              "v": 17646568
             },
             {
               "c": "1411010100000000",
               "d": "Receita agropecuária - Principal",
               "v": 13941640
-            },
-            {
-              "c": "1321011104540000",
-              "d": "Rendimentos - Convênio FPE - 5033/25",
-              "v": 11493703
             },
             {
               "c": "1321011101130000",
@@ -7070,9 +7254,14 @@
               "v": 9315299
             },
             {
+              "c": "1321011104070000",
+              "d": "Rendimentos - Sistema Esgoto Sanitário",
+              "v": 7604269
+            },
+            {
               "c": "1321011103150000",
               "d": "Rendimentos - Construção CRAS",
-              "v": 7108625
+              "v": 7429230
             },
             {
               "c": "1999992304000000",
@@ -7080,29 +7269,24 @@
               "v": 6972142
             },
             {
-              "c": "1321011104070000",
-              "d": "Rendimentos - Sistema Esgoto Sanitário",
-              "v": 6426621
+              "c": "1321011104240000",
+              "d": "Rendimentos - Finisa III",
+              "v": 5310140
             },
             {
               "c": "1321012100000000",
               "d": "Remuneração de depósitos bancários - salário-educação - Principal",
-              "v": 4469963
-            },
-            {
-              "c": "1321011104240000",
-              "d": "Rendimentos - Finisa III",
-              "v": 4461339
+              "v": 4683559
             },
             {
               "c": "1321011102270000",
               "d": "Rendimentos - AT Especializada",
-              "v": 4027352
+              "v": 4494097
             },
             {
               "c": "1321011104260000",
               "d": "Rendimentos - Emenda Giovani Cherini",
-              "v": 3792884
+              "v": 4261937
             },
             {
               "c": "1411010300000000",
@@ -7112,7 +7296,7 @@
             {
               "c": "1321011101010000",
               "d": "Rendimentos - MDE",
-              "v": 2219284
+              "v": 2262217
             },
             {
               "c": "1611010301000000",
@@ -7120,29 +7304,44 @@
               "v": 2153358
             },
             {
-              "c": "1321011103010000",
-              "d": "Rendimentos - FUNDICA",
-              "v": 1811151
-            },
-            {
               "c": "1321011104220000",
               "d": "Rendimentos - Urbanismo/Infraestrutura",
-              "v": 1649743
+              "v": 1963619
+            },
+            {
+              "c": "1321011103010000",
+              "d": "Rendimentos - FUNDICA",
+              "v": 1939921
             },
             {
               "c": "1321011104310000",
               "d": "Rendimentos - Placas Solares",
-              "v": 1622093
-            },
-            {
-              "c": "1321011102380000",
-              "d": "Rendimentos - Portaria 9402/2025",
-              "v": 1449844
+              "v": 1919416
             },
             {
               "c": "1321011104060000",
               "d": "Rendimentos - Iluminação Pública",
-              "v": 1337681
+              "v": 1677241
+            },
+            {
+              "c": "1321011102540000",
+              "d": "Rendimentos - Portaria GM/MS 11.699/26",
+              "v": 1611056
+            },
+            {
+              "c": "1321011102380000",
+              "d": "Rendimentos - Portaria 9402/2025",
+              "v": 1601748
+            },
+            {
+              "c": "1321011104050000",
+              "d": "Rendimentos - Alienação de Bens",
+              "v": 1325436
+            },
+            {
+              "c": "1321011102200000",
+              "d": "Rendimentos - Incentivo Financeiro",
+              "v": 1305281
             },
             {
               "c": "1321011104480000",
@@ -7152,17 +7351,12 @@
             {
               "c": "1321011104270000",
               "d": "Rendimentos - Pompeu Mattos",
-              "v": 1195822
+              "v": 1230206
             },
             {
-              "c": "1321011102200000",
-              "d": "Rendimentos - Incentivo Financeiro",
-              "v": 1136357
-            },
-            {
-              "c": "1321011102540000",
-              "d": "Rendimentos - Portaria GM/MS 11.699/26",
-              "v": 1119661
+              "c": "1321011102460000",
+              "d": "Rendimentos - E. P. - 202640730002 - SANDERSON",
+              "v": 1147476
             },
             {
               "c": "1922990104000000",
@@ -7170,24 +7364,34 @@
               "v": 935302
             },
             {
-              "c": "1321011104050000",
-              "d": "Rendimentos - Alienação de Bens",
-              "v": 934024
-            },
-            {
-              "c": "1321011102460000",
-              "d": "Rendimentos - E. P. - 202640730002 - SANDERSON",
-              "v": 850242
-            },
-            {
-              "c": "1321011104490000",
-              "d": "Rendimentos - RS Qualifica I",
-              "v": 762691
+              "c": "1321011102440000",
+              "d": "Rendimentos - E. P. 202637180001 - MARCIO BIOLCHI",
+              "v": 913320
             },
             {
               "c": "1321011102470000",
               "d": "Rendimentos - E. P. - 202620230008 PAULO PAIM",
-              "v": 724209
+              "v": 872965
+            },
+            {
+              "c": "1321011104490000",
+              "d": "Rendimentos - RS Qualifica I",
+              "v": 864856
+            },
+            {
+              "c": "1321011104170000",
+              "d": "Rendimentos - Praça Boa Esperança",
+              "v": 846608
+            },
+            {
+              "c": "1321011102280000",
+              "d": "Rendimentos - Vigilância em Saúde",
+              "v": 802020
+            },
+            {
+              "c": "1321011104530000",
+              "d": "Rendimentos - Convênio FPE - 1179/26",
+              "v": 762804
             },
             {
               "c": "1611010401000000",
@@ -7195,14 +7399,9 @@
               "v": 716434
             },
             {
-              "c": "1321011104170000",
-              "d": "Rendimentos - Praça Boa Esperança",
-              "v": 705734
-            },
-            {
               "c": "1321011104200000",
               "d": "Rendimentos - Emenda Parl.",
-              "v": 700591
+              "v": 708686
             },
             {
               "c": "1321011101030000",
@@ -7210,9 +7409,19 @@
               "v": 696415
             },
             {
-              "c": "1321011102280000",
-              "d": "Rendimentos - Vigilância em Saúde",
-              "v": 673698
+              "c": "1321011102180000",
+              "d": "Rendimentos - Estruturação Especializada",
+              "v": 677557
+            },
+            {
+              "c": "1321011102480000",
+              "d": "Rendimentos - E. P. 202628670002-MARCON",
+              "v": 669748
+            },
+            {
+              "c": "1321011102150000",
+              "d": "Rendimentos - Vigilância Saúde",
+              "v": 668645
             },
             {
               "c": "1321011103020000",
@@ -7225,9 +7434,14 @@
               "v": 654756
             },
             {
-              "c": "1321011102440000",
-              "d": "Rendimentos - E. P. 202637180001 - MARCIO BIOLCHI",
-              "v": 654409
+              "c": "1321011102060000",
+              "d": "Rendimentos - Equipamentos UBS",
+              "v": 634101
+            },
+            {
+              "c": "1321011102120000",
+              "d": "Rendimentos - SIA/SUS",
+              "v": 627903
             },
             {
               "c": "1321011104440000",
@@ -7240,9 +7454,14 @@
               "v": 626272
             },
             {
-              "c": "1321011102150000",
-              "d": "Rendimentos - Vigilância Saúde",
-              "v": 585924
+              "c": "1321011104520000",
+              "d": "Rendimentos - Convênio FPE - 1730/2026 - Projeto Melhores Amigos",
+              "v": 624659
+            },
+            {
+              "c": "1321011102450000",
+              "d": "Rendimentos - E. P. - 202643080002 - ANY ORTIZ",
+              "v": 622732
             },
             {
               "c": "1321011101070000",
@@ -7250,9 +7469,14 @@
               "v": 577941
             },
             {
-              "c": "1321011102060000",
-              "d": "Rendimentos - Equipamentos UBS",
-              "v": 575139
+              "c": "1321011102010000",
+              "d": "Rendimentos - ASPS",
+              "v": 566109
+            },
+            {
+              "c": "1321011104350000",
+              "d": "Rendimentos - Emenda Patrícia Alba",
+              "v": 565912
             },
             {
               "c": "1321011103030000",
@@ -7260,24 +7484,19 @@
               "v": 557316
             },
             {
-              "c": "1321011102480000",
-              "d": "Rendimentos - E. P. 202628670002-MARCON",
-              "v": 551516
+              "c": "1321011102080000",
+              "d": "Rendimentos - Sociodemográfico",
+              "v": 553716
             },
             {
-              "c": "1321011102180000",
-              "d": "Rendimentos - Estruturação Especializada",
-              "v": 521975
+              "c": "1321011102230000",
+              "d": "Rendimentos - Qualifica Vigilância",
+              "v": 540521
             },
             {
-              "c": "1321011104530000",
-              "d": "Rendimentos - Convênio FPE - 1179/26",
-              "v": 520059
-            },
-            {
-              "c": "1321011102010000",
-              "d": "Rendimentos - ASPS",
-              "v": 519301
+              "c": "1321011104510000",
+              "d": "Rendimentos - Convênio FPE - 1649/26",
+              "v": 523709
             },
             {
               "c": "1999992199010000",
@@ -7285,29 +7504,24 @@
               "v": 510000
             },
             {
+              "c": "1321011104250000",
+              "d": "Rendimentos - Emenda Pompeu Mattos",
+              "v": 508798
+            },
+            {
               "c": "1321011104370000",
               "d": "Rendimentos - Sedac",
               "v": 508654
             },
             {
-              "c": "1321011102230000",
-              "d": "Rendimentos - Qualifica Vigilância",
-              "v": 505573
+              "c": "1321011102090000",
+              "d": "Rendimentos - Farmácia Cuidar Mais",
+              "v": 498787
             },
             {
-              "c": "1321011104350000",
-              "d": "Rendimentos - Emenda Patrícia Alba",
-              "v": 502768
-            },
-            {
-              "c": "1321011102120000",
-              "d": "Rendimentos - SIA/SUS",
-              "v": 497912
-            },
-            {
-              "c": "1321011104250000",
-              "d": "Rendimentos - Emenda Pompeu Mattos",
-              "v": 497882
+              "c": "1321011102130000",
+              "d": "Rendimentos - PACS Agentes Comun",
+              "v": 481176
             },
             {
               "c": "1321011103100000",
@@ -7320,19 +7534,14 @@
               "v": 476463
             },
             {
-              "c": "1321011102080000",
-              "d": "Rendimentos - Sociodemográfico",
-              "v": 455291
+              "c": "1321011102330000",
+              "d": "Rendimentos - Transporte Eletivo",
+              "v": 474902
             },
             {
-              "c": "1321011102090000",
-              "d": "Rendimentos - Farmácia Cuidar Mais",
-              "v": 439126
-            },
-            {
-              "c": "1321011102450000",
-              "d": "Rendimentos - E. P. - 202643080002 - ANY ORTIZ",
-              "v": 438531
+              "c": "1321011101180000",
+              "d": "Rendimentos - Transporte Escolar",
+              "v": 435304
             },
             {
               "c": "1411010400000000",
@@ -7340,9 +7549,14 @@
               "v": 408044
             },
             {
-              "c": "1321011102130000",
-              "d": "Rendimentos - PACS Agentes Comun",
-              "v": 392476
+              "c": "1321011102400000",
+              "d": "Rendimentos - Portaria SES 1228/25",
+              "v": 398905
+            },
+            {
+              "c": "1321011102530000",
+              "d": "Rendimentos - E. P. 740 DELEGADO ZUCCO",
+              "v": 390155
             },
             {
               "c": "1321011101170000",
@@ -7350,9 +7564,9 @@
               "v": 385931
             },
             {
-              "c": "1321011104520000",
-              "d": "Rendimentos - Convênio FPE - 1730/2026 - Projeto Melhores Amigos",
-              "v": 382452
+              "c": "1321011102430000",
+              "d": "Rendimentos - PORTARIA 7769/25",
+              "v": 379090
             },
             {
               "c": "1321011101050000",
@@ -7365,14 +7579,14 @@
               "v": 375556
             },
             {
-              "c": "1321011102330000",
-              "d": "Rendimentos - Transporte Eletivo",
-              "v": 369561
+              "c": "1321011102490000",
+              "d": "Rendimentos - E. P. - 1744 AIRTON ARTUS",
+              "v": 357624
             },
             {
-              "c": "1321011104510000",
-              "d": "Rendimentos - Convênio FPE - 1649/26",
-              "v": 330166
+              "c": "1321011102390000",
+              "d": "Rendimentos - FME - Farmácia Especial",
+              "v": 334564
             },
             {
               "c": "1321011104380000",
@@ -7380,9 +7594,19 @@
               "v": 330082
             },
             {
-              "c": "1321011102400000",
-              "d": "Rendimentos - Portaria SES 1228/25",
-              "v": 308940
+              "c": "1321011102500000",
+              "d": "Rendimentos - E. P. 1871 ELTON WEBER",
+              "v": 319504
+            },
+            {
+              "c": "1321011102520000",
+              "d": "Rendimentos - E. P. 1653 ELIZANDRO SABINO",
+              "v": 317375
+            },
+            {
+              "c": "1321011102030000",
+              "d": "Rendimentos - PIM",
+              "v": 311551
             },
             {
               "c": "1321011104450000",
@@ -7390,44 +7614,44 @@
               "v": 308297
             },
             {
+              "c": "1321011102410000",
+              "d": "Rendimentos - Rede Bem Cuidar",
+              "v": 305498
+            },
+            {
+              "c": "1321011102360000",
+              "d": "Rendimentos - Saúde Mental",
+              "v": 301005
+            },
+            {
+              "c": "1321011102290000",
+              "d": "Rendimentos - Portaria 7287/25",
+              "v": 292157
+            },
+            {
+              "c": "1321011102170000",
+              "d": "Rendimentos - Assistência Farmacêutica",
+              "v": 288836
+            },
+            {
+              "c": "1321011102370000",
+              "d": "Rendimentos - Portaria 200/25",
+              "v": 280785
+            },
+            {
               "c": "1321011103130000",
               "d": "Rendimentos - Medida Provisória 1218",
               "v": 280237
             },
             {
-              "c": "1321011102030000",
-              "d": "Rendimentos - PIM",
-              "v": 280113
+              "c": "1321011104120000",
+              "d": "Rendimentos - Emenda Parl",
+              "v": 279986
             },
             {
-              "c": "1321011102430000",
-              "d": "Rendimentos - PORTARIA 7769/25",
-              "v": 273140
-            },
-            {
-              "c": "1321011102360000",
-              "d": "Rendimentos - Saúde Mental",
-              "v": 272207
-            },
-            {
-              "c": "1321011102390000",
-              "d": "Rendimentos - FME - Farmácia Especial",
-              "v": 270664
-            },
-            {
-              "c": "1321011102410000",
-              "d": "Rendimentos - Rede Bem Cuidar",
-              "v": 267793
-            },
-            {
-              "c": "1321011102290000",
-              "d": "Rendimentos - Portaria 7287/25",
-              "v": 263672
-            },
-            {
-              "c": "1321011101180000",
-              "d": "Rendimentos - Transporte Escolar",
-              "v": 262301
+              "c": "1321011102210000",
+              "d": "Rendimentos - Piso da Enfermagem",
+              "v": 261811
             },
             {
               "c": "1321011103050000",
@@ -7440,44 +7664,29 @@
               "v": 252253
             },
             {
-              "c": "1321011102490000",
-              "d": "Rendimentos - E. P. - 1744 AIRTON ARTUS",
-              "v": 245852
-            },
-            {
-              "c": "1321011102370000",
-              "d": "Rendimentos - Portaria 200/25",
-              "v": 239617
-            },
-            {
-              "c": "1321011104120000",
-              "d": "Rendimentos - Emenda Parl",
-              "v": 235231
-            },
-            {
-              "c": "1321011102500000",
-              "d": "Rendimentos - E. P. 1871 ELTON WEBER",
-              "v": 233048
-            },
-            {
-              "c": "1321011102210000",
-              "d": "Rendimentos - Piso da Enfermagem",
-              "v": 233047
-            },
-            {
               "c": "1321011102040000",
               "d": "Rendimentos Oficina Terapêutica",
-              "v": 216364
-            },
-            {
-              "c": "1321011102520000",
-              "d": "Rendimentos - E. P. 1653 ELIZANDRO SABINO",
-              "v": 211275
+              "v": 246700
             },
             {
               "c": "1321011104100000",
               "d": "Rendimentos - Emenda Parl",
-              "v": 198403
+              "v": 236151
+            },
+            {
+              "c": "1321011104500000",
+              "d": "Rendimentos - Portaria SEMA 128/26 - FUMBEA-RS",
+              "v": 229267
+            },
+            {
+              "c": "1321011104080000",
+              "d": "Rendimentos - Emenda Parlamentar - Retro",
+              "v": 214471
+            },
+            {
+              "c": "1321011102510000",
+              "d": "Rendimentos - E. P. 2173 ADÃO PRETTO",
+              "v": 199543
             },
             {
               "c": "1321011103120000",
@@ -7485,19 +7694,24 @@
               "v": 197027
             },
             {
-              "c": "1321011102510000",
-              "d": "Rendimentos - E. P. 2173 ADÃO PRETTO",
-              "v": 182684
+              "c": "1321011103090000",
+              "d": "Rendimentos - PVAC CUSTEIO",
+              "v": 180303
             },
             {
-              "c": "1321011102170000",
-              "d": "Rendimentos - Assistência Farmacêutica",
-              "v": 180985
+              "c": "1321011104160000",
+              "d": "Rendimentos - Emenda Parl",
+              "v": 176480
             },
             {
-              "c": "1321011104080000",
-              "d": "Rendimentos - Emenda Parlamentar - Retro",
-              "v": 180154
+              "c": "1321011102240000",
+              "d": "Rendimentos - APS Port 8722/2024",
+              "v": 175724
+            },
+            {
+              "c": "1321011102070000",
+              "d": "Rendimentos - Atenção Primária Estado",
+              "v": 173956
             },
             {
               "c": "1411010200000000",
@@ -7505,39 +7719,19 @@
               "v": 171638
             },
             {
-              "c": "1321011102240000",
-              "d": "Rendimentos - APS Port 8722/2024",
-              "v": 165150
-            },
-            {
               "c": "1321011104550000",
               "d": "Rendimentos - Convênio FPE - 3058/24 - Desvio Rodoviário",
-              "v": 156875
-            },
-            {
-              "c": "1321011102530000",
-              "d": "Rendimentos - E. P. 740 DELEGADO ZUCCO",
-              "v": 153453
+              "v": 159533
             },
             {
               "c": "1321011104320000",
               "d": "Rendimentos - Emenda Parlm/Arquibancada Rolantchê",
-              "v": 149401
+              "v": 152869
             },
             {
-              "c": "1321011104160000",
+              "c": "1321011104110000",
               "d": "Rendimentos - Emenda Parl",
-              "v": 148271
-            },
-            {
-              "c": "1321011102070000",
-              "d": "Rendimentos - Atenção Primária Estado",
-              "v": 146787
-            },
-            {
-              "c": "1321011104500000",
-              "d": "Rendimentos - Portaria SEMA 128/26 - FUMBEA-RS",
-              "v": 142129
+              "v": 144199
             },
             {
               "c": "1321011102100000",
@@ -7550,24 +7744,19 @@
               "v": 132000
             },
             {
-              "c": "1321011104110000",
-              "d": "Rendimentos - Emenda Parl",
-              "v": 121150
-            },
-            {
-              "c": "1321011103090000",
-              "d": "Rendimentos - PVAC CUSTEIO",
-              "v": 108550
-            },
-            {
               "c": "1321011104130000",
               "d": "Rendimentos - Emenda Parl",
-              "v": 106160
+              "v": 125925
             },
             {
               "c": "1321011104190000",
               "d": "Rendimentos - Emenda Parl",
-              "v": 104975
+              "v": 124971
+            },
+            {
+              "c": "1321011104210000",
+              "d": "Rendimentos - Emenda Parl",
+              "v": 118917
             },
             {
               "c": "1321011102310000",
@@ -7575,19 +7764,29 @@
               "v": 104638
             },
             {
-              "c": "1321011104210000",
-              "d": "Rendimentos - Emenda Parl",
-              "v": 99889
-            },
-            {
               "c": "1321011104390000",
               "d": "Rendimentos - CIDE",
               "v": 99295
             },
             {
+              "c": "1321011104140000",
+              "d": "Rendimentos - Emenda Parl",
+              "v": 98578
+            },
+            {
+              "c": "1321011102160000",
+              "d": "Rendimentos - Vigilância Sanitária",
+              "v": 95204
+            },
+            {
               "c": "1321011103110000",
               "d": "Rendimentos - FNAS - Incremento Temporário",
               "v": 95114
+            },
+            {
+              "c": "1321011104180000",
+              "d": "Rendimentos - Emenda Parl",
+              "v": 94103
             },
             {
               "c": "1321011102420000",
@@ -7600,19 +7799,9 @@
               "v": 85323
             },
             {
-              "c": "1321011104140000",
-              "d": "Rendimentos - Emenda Parl",
-              "v": 83105
-            },
-            {
-              "c": "1321011104180000",
-              "d": "Rendimentos - Emenda Parl",
-              "v": 79046
-            },
-            {
-              "c": "1321011102160000",
-              "d": "Rendimentos - Vigilância Sanitária",
-              "v": 78378
+              "c": "1321011102110000",
+              "d": "Rendimentos - Saúde Mental",
+              "v": 84449
             },
             {
               "c": "1321011101160000",
@@ -7625,11 +7814,6 @@
               "v": 74308
             },
             {
-              "c": "1321011102110000",
-              "d": "Rendimentos - Saúde Mental",
-              "v": 72966
-            },
-            {
               "c": "1321011102340000",
               "d": "Rendimentos - FUS",
               "v": 69314
@@ -7640,9 +7824,24 @@
               "v": 62797
             },
             {
+              "c": "1321011102020000",
+              "d": "Rendimentos - Farmácia Básica",
+              "v": 61306
+            },
+            {
               "c": "1321011103080000",
               "d": "Rendimentos - Procad SUAS",
               "v": 57554
+            },
+            {
+              "c": "1321011103160000",
+              "d": "Rendimentos - PGE Mulher",
+              "v": 56950
+            },
+            {
+              "c": "1321011104090000",
+              "d": "Rendimentos - Emenda Parlamentar Praça",
+              "v": 56003
             },
             {
               "c": "1321011104020000",
@@ -7650,19 +7849,9 @@
               "v": 54961
             },
             {
-              "c": "1321011102020000",
-              "d": "Rendimentos - Farmácia Básica",
-              "v": 53673
-            },
-            {
               "c": "1321011102140000",
               "d": "Rendimentos - Farm Básica",
               "v": 49099
-            },
-            {
-              "c": "1321011104090000",
-              "d": "Rendimentos - Emenda Parlamentar Praça",
-              "v": 47051
             },
             {
               "c": "1321011103070000",
@@ -7670,19 +7859,19 @@
               "v": 47048
             },
             {
+              "c": "1321011104150000",
+              "d": "Rendimentos - Emenda Parl",
+              "v": 31367
+            },
+            {
               "c": "1321011102320000",
               "d": "Rendimentos - Portaria 7632/2025.",
               "v": 27820
             },
             {
-              "c": "1321011104150000",
-              "d": "Rendimentos - Emenda Parl",
-              "v": 26444
-            },
-            {
               "c": "1321011104040000",
               "d": "Rendimentos - Multas de Transito",
-              "v": 25631
+              "v": 27099
             },
             {
               "c": "1321011101090000",
@@ -7793,23 +7982,23 @@
         }
       },
       "anterior": {
-        "ate": "2025-12-21",
-        "arrecadado": 12971530786,
+        "ate": "2025-12-22",
+        "arrecadado": 12976518929,
         "grupos": {
-          "municipal": 1924330120,
+          "municipal": 1929134591,
           "fora": 10535184186,
-          "outras": 512016480
+          "outras": 512200152
         },
         "categorias": {
-          "iss": 757068332,
-          "iptu": 336165958,
-          "itbi": 99876726,
-          "irrf": 338004539,
-          "taxas": 256303677,
+          "iss": 758743317,
+          "iptu": 336429594,
+          "itbi": 100478061,
+          "irrf": 339691123,
+          "taxas": 256881608,
           "cosip": 132822057,
           "outros-municipais": 4088831,
           "transferencias": 10535184186,
-          "outras": 512016480
+          "outras": 512200152
         }
       }
     }
