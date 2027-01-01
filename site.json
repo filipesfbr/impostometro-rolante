@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "coletado_em": "2026-12-31T14:11:03-03:00",
+  "coletado_em": "2027-01-01T14:22:57-03:00",
   "ultimo_lancamento": "2026-12-30",
   "fonte": {
     "portal": "https://transparencia.abase.com.br/home/apvqyIT7vjY=",
@@ -93,8 +93,8 @@
     }
   ],
   "validacao": {
-    "meses_ok": 24,
-    "meses_total": 24
+    "meses_ok": 13,
+    "meses_total": 13
   },
   "historico": [
     {
@@ -6718,8 +6718,8 @@
     },
     "2026": {
       "ano": 2026,
-      "ate": "2026-12-30",
-      "mes_parcial": 12,
+      "ate": "2026-12-31",
+      "mes_parcial": null,
       "arrecadado": 14159750637,
       "orcado": 14264000000,
       "percentual": 99.27,
@@ -8600,23 +8600,248 @@
         }
       },
       "anterior": {
-        "ate": "2025-12-30",
-        "arrecadado": 13486526069,
+        "ate": "2025-12-31",
+        "arrecadado": 13490019159,
         "grupos": {
-          "municipal": 1965647558,
-          "fora": 11008857614,
-          "outras": 512020897
+          "municipal": 1966851826,
+          "fora": 11010596325,
+          "outras": 512571008
         },
         "categorias": {
-          "iss": 765862334,
-          "iptu": 337529390,
-          "itbi": 101726686,
+          "iss": 766292049,
+          "iptu": 337768488,
+          "itbi": 101886686,
           "irrf": 365553363,
-          "taxas": 258041514,
+          "taxas": 258365847,
           "cosip": 132822057,
-          "outros-municipais": 4112214,
-          "transferencias": 11008857614,
-          "outras": 512020897
+          "outros-municipais": 4163336,
+          "transferencias": 11010596325,
+          "outras": 512571008
+        }
+      }
+    },
+    "2027": {
+      "ano": 2027,
+      "ate": "2027-01-01",
+      "mes_parcial": 1,
+      "arrecadado": 0,
+      "orcado": 14010000000,
+      "percentual": 0,
+      "por_mes": [
+        0,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "municipal_por_mes": [
+        0,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "grupos": {
+        "municipal": 0,
+        "fora": 0,
+        "outras": 0
+      },
+      "categorias": {
+        "iss": {
+          "total": 0,
+          "por_mes": [
+            0,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "codigos": []
+        },
+        "iptu": {
+          "total": 0,
+          "por_mes": [
+            0,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "codigos": []
+        },
+        "itbi": {
+          "total": 0,
+          "por_mes": [
+            0,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "codigos": []
+        },
+        "irrf": {
+          "total": 0,
+          "por_mes": [
+            0,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "codigos": []
+        },
+        "taxas": {
+          "total": 0,
+          "por_mes": [
+            0,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "codigos": []
+        },
+        "cosip": {
+          "total": 0,
+          "por_mes": [
+            0,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "codigos": []
+        },
+        "outros-municipais": {
+          "total": 0,
+          "por_mes": [
+            0,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "codigos": []
+        },
+        "transferencias": {
+          "total": 0,
+          "por_mes": [
+            0,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "codigos": []
+        },
+        "outras": {
+          "total": 0,
+          "por_mes": [
+            0,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "codigos": []
+        }
+      },
+      "anterior": {
+        "ate": "2026-01-01",
+        "arrecadado": 0,
+        "grupos": {
+          "municipal": 0,
+          "fora": 0,
+          "outras": 0
+        },
+        "categorias": {
+          "iss": 0,
+          "iptu": 0,
+          "itbi": 0,
+          "irrf": 0,
+          "taxas": 0,
+          "cosip": 0,
+          "outros-municipais": 0,
+          "transferencias": 0,
+          "outras": 0
         }
       }
     }

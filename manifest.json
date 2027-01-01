@@ -1,5 +1,5 @@
 {
-  "coletado_em": "2026-12-31T14:11:03-03:00",
+  "coletado_em": "2027-01-01T14:22:57-03:00",
   "fonte": {
     "portal": "https://transparencia.abase.com.br/home/apvqyIT7vjY=",
     "api": "https://apitransparencia.abase.com.br/",
@@ -8,71 +8,10 @@
   "ultimo_lancamento": "2026-12-30",
   "anos": [
     2025,
-    2026
+    2026,
+    2027
   ],
   "validacao": {
-    "2025": {
-      "1": {
-        "soma": 947648792,
-        "totalizador": 947648792,
-        "ok": true
-      },
-      "2": {
-        "soma": 1189566025,
-        "totalizador": 1189566025,
-        "ok": true
-      },
-      "3": {
-        "soma": 819319575,
-        "totalizador": 819319575,
-        "ok": true
-      },
-      "4": {
-        "soma": 1312060221,
-        "totalizador": 1312060221,
-        "ok": true
-      },
-      "5": {
-        "soma": 1352186751,
-        "totalizador": 1352186751,
-        "ok": true
-      },
-      "6": {
-        "soma": 1380474464,
-        "totalizador": 1380474464,
-        "ok": true
-      },
-      "7": {
-        "soma": 1047611417,
-        "totalizador": 1047611417,
-        "ok": true
-      },
-      "8": {
-        "soma": 975903073,
-        "totalizador": 975903073,
-        "ok": true
-      },
-      "9": {
-        "soma": 1069795386,
-        "totalizador": 1069795386,
-        "ok": true
-      },
-      "10": {
-        "soma": 877372378,
-        "totalizador": 877372378,
-        "ok": true
-      },
-      "11": {
-        "soma": 1008140745,
-        "totalizador": 1008140745,
-        "ok": true
-      },
-      "12": {
-        "soma": 1509940332,
-        "totalizador": 1509940332,
-        "ok": true
-      }
-    },
     "2026": {
       "1": {
         "soma": 1033599526,
@@ -134,18 +73,28 @@
         "totalizador": 1586772140,
         "ok": true
       }
+    },
+    "2027": {
+      "1": {
+        "soma": 0,
+        "totalizador": 0,
+        "ok": true
+      }
     }
   },
   "arquivos": {
-    "receitas/2025.json": "sha256:9dd4eb9fcf2f6e36f4fc64641e3b4e0132e226a0bc785f83ac73a0de4df956b9",
-    "receitas/2025.csv": "sha256:3704afffd14ffe599228fcf33293cb743ca82b8775b47897e89f15180a8aeaf7",
-    "totais/2025.json": "sha256:084d2af37c2f062bbf5d99053894b29c056e3ba26f2f695bef370c49fdeec98b",
     "receitas/2026.json": "sha256:d8ded0e2fdbbbaffd21a45629b6fcdf7959c41141e418489e6228fac16237581",
     "receitas/2026.csv": "sha256:82d577e0f520a89f05e3a220f2fad3aaa161f5cb0da4efc328ed52c90433ad0c",
     "totais/2026.json": "sha256:3580aba3ea8e94dd8c3af8bf2c6458a451d929db1c48e36cb9c04a8316d4de73",
+    "receitas/2027.json": "sha256:2ba33ca0557f1bb5b7ba88d67f9d0093c7185a36ec51fe2b7bd9372d3e001d6d",
+    "receitas/2027.csv": "sha256:759e8769e5b03ec3236150b43c2db38347191db7d1cbeb57f5967fad0c594736",
+    "totais/2027.json": "sha256:583363c553f7bded40e5080f7fffe9e43ae836958664e595f61f2fd407e13a1e",
     "codigos.json": "sha256:a875f71f28c70ede5a24d87dde5d99766fcc9dcdf9218622dbea4c825ed05df3",
     "populacao.json": "sha256:53ef5d5b7e24fbf228a861462f830b75f820a11a989cac4a858aef28a16bdd92",
     "historico-alteracoes.json": "sha256:e8555fe5b1e48ccda1c79f43e8820f699d457b1f8bff1970e13437977223c89a",
-    "site.json": "sha256:9e51e62e61eb4fb00fc077117dec263671747d0fc7b493c88b3c06050937824b"
+    "receitas/2025.json": "sha256:9dd4eb9fcf2f6e36f4fc64641e3b4e0132e226a0bc785f83ac73a0de4df956b9",
+    "receitas/2025.csv": "sha256:3704afffd14ffe599228fcf33293cb743ca82b8775b47897e89f15180a8aeaf7",
+    "totais/2025.json": "sha256:084d2af37c2f062bbf5d99053894b29c056e3ba26f2f695bef370c49fdeec98b",
+    "site.json": "sha256:5872903b4e30d457e894c19d82a63b6c5d398041721bfb285ec99253f425394f"
   }
 }
