@@ -1,6 +1,6 @@
 {
   "name": "impostometro-rolante",
-  "version": "1.0.12",
+  "version": "1.0.13",
   "private": true,
   "type": "module",
   "description": "Quanto a Prefeitura de Rolante-RS arrecada, com dados do Portal da Transparência. Site independente.",
@@ -15,7 +15,7 @@
     "coletar": "node coletor/src/coletar.ts",
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
-    "build": "tsc -p tsconfig.json && npm run build -w site",
+    "build": "node node_modules/@typescript/native/bin/tsc -p tsconfig.json && npm run build -w site",
     "test": "vitest run",
     "checks": "node coletor/checks/categorias.check.ts",
     "dev": "npm run dev -w site"
@@ -23,6 +23,7 @@
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@types/node": "^26.6.12",
+    "@typescript/native": "npm:typescript@7.1.2",
     "eslint": "^10.17.0",
     "globals": "^17.15.0",
     "typescript": "^6.0.3",
